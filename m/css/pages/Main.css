@@ -447,6 +447,44 @@ section:has(> .stats){padding-top:0!important;padding-bottom:20px!important}
 .vs.vs-navy .shut-i{background:rgba(231,161,28,.16);color:#F3C664}
 .vs.vs-navy .shut-list b{color:#FFFFFF}
 .vs.vs-navy .shut-list small{color:#C6CEDB}
+section:has(> .stats){background:#0C2242!important;border:0!important;padding-bottom:8px!important}
+.vs.vs-navy{padding-top:40px!important}
+.reel-btn{top:57%!important;left:50%!important;right:auto!important;transform:translate(-50%,-50%)!important;width:46px!important;height:46px!important;padding:0!important;gap:0!important;border-radius:50%!important;background:rgba(12,34,66,.32)!important;-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);border:1.5px solid rgba(255,255,255,.75)!important;color:#FFFFFF!important;box-shadow:0 0 0 7px rgba(255,255,255,.10),0 10px 26px rgba(6,14,28,.35)!important;display:flex!important;align-items:center;justify-content:center;transition:background .35s,border-color .35s,color .35s,transform .35s,box-shadow .35s}
+.reel-btn svg{width:17px!important;height:17px!important;margin:0 0 0 2px!important}
+.reel-dur{display:none!important}
+.reel-play:hover .reel-btn,.reel-play:focus-visible .reel-btn{background:#E7A11C!important;border-color:#E7A11C!important;color:#13233F!important;transform:translate(-50%,-50%) scale(1.06)!important;box-shadow:0 0 0 9px rgba(231,161,28,.22),0 12px 28px rgba(6,14,28,.4)!important}
+/* radius-system + stats-below 2026-11-25 */
+body .root .dsk.dsk .kstats,body .root .dsk.dsk .astrip,body .root .dsk.dsk .card,body .root .dsk.dsk .cu,body .root .dsk.dsk .cu-list,body .root .dsk.dsk .mt,body .root .dsk.dsk .shut,body .root .dsk.dsk .vs-play,body .root .dsk.dsk .vs-media,body .root .dsk.dsk .mtile,body .root .dsk.dsk .nw-card,body .root .dsk.dsk .reel-play,body .root .dsk.dsk .reel-media,body .root .dsk.dsk .tour,body .root .dsk.dsk .cib,body .root .dsk.dsk .prog,body .root .dsk.dsk .wr,body .root .dsk.dsk .stats,.kstats,.astrip,.card,.cu,.cu-list,.mt,.shut,.vs-play,.vs-media,.mtile,.nw-card,.reel-play,.reel-media,.tour,.cib,.prog,.wr,.stats{border-radius:10px!important}
+body .root .dsk.dsk .astrip-ic,body .root .dsk.dsk .cu-d,body .root .dsk.dsk .shut-ico,body .root .dsk.dsk .shut-list li,body .root .dsk.dsk .wr-th,body .root .dsk.dsk .btn:not(.hc-cta),body .root .dsk.dsk .hc-cta,body .root .dsk.dsk .cib-logos,.astrip-ic,.cu-d,.shut-ico,.shut-list li,.wr-th,.btn:not(.hc-cta),.hc-cta,.cib-logos{border-radius:8px!important}
+.hero-in{padding-bottom:48px!important}
+section:has(> .stats){background:#FFFFFF!important;border:0!important;padding-top:28px!important;padding-bottom:28px!important}
+.stats{margin-top:0!important;gap:0!important;background:#FFFFFF!important;box-shadow:none!important;border:1px solid #DCE2EB!important}
+.stat{padding:16px 10px 15px!important;background:transparent!important;border:0!important}
+.stat:nth-child(2n){border-left:1px solid #E6EAF0!important}
+.stat:nth-child(n+3){border-top:1px solid #E6EAF0!important}
+.stat b{font-size:24px!important;color:#13233F!important}
+.stat span{color:#5E6878!important;font-weight:600!important}
+.vs.vs-navy{padding-top:48px!important}
+.reel-q{bottom:44px!important}
+.reel-btn{top:auto!important;bottom:12px!important;left:12px!important;right:auto!important;transform:none!important;width:auto!important;height:24px!important;padding:0!important;gap:8px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;color:#FFFFFF!important;display:inline-flex!important;align-items:center;font-size:12px;font-weight:600;letter-spacing:.01em}
+.reel-btn svg{box-sizing:border-box;width:24px!important;height:24px!important;padding:7px 6px 7px 8px!important;margin:0!important;border-radius:50%;background:#E7A11C;color:#13233F;transition:background .3s,transform .3s}
+.reel-dur{display:inline-block!important;font-variant-numeric:tabular-nums}
+.reel-dur::before{content:"Watch · "}
+.reel-play:hover .reel-btn,.reel-play:focus-visible .reel-btn{background:transparent!important;border:0!important;transform:none!important;box-shadow:none!important;color:#FFFFFF!important}
+.reel-play:hover .reel-btn svg,.reel-play:focus-visible .reel-btn svg{background:#F3C664;transform:scale(1.08)}
+.vs-btn{background:#E7A11C!important;border:0!important;color:#13233F!important;box-shadow:0 6px 18px rgba(9,22,43,.3)!important}
+.vs-play:hover .vs-btn{background:#F3C664!important;border:0!important;color:#13233F!important}
+.vs.vs-navy .vs-btn{background:#E7A11C!important;border:0!important;color:#13233F!important;box-shadow:0 6px 18px rgba(9,22,43,.3)!important}
+.vs.vs-navy .vs-play:hover .vs-btn{background:#F3C664!important;border:0!important;color:#13233F!important}
+.vs-tags{position:absolute;top:10px;left:10px;z-index:2;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
+.vs-tag{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;background:rgba(12,34,66,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#FFFFFF;font-size:11.5px;font-weight:700;letter-spacing:.02em;line-height:1;white-space:nowrap}
+.vs-tag-award{background:#E7A11C;color:#13233F}
+.vs-tag-award svg{flex:none}
+.vs-tag{background:rgba(255,255,255,.22)!important;-webkit-backdrop-filter:blur(8px) saturate(140%);backdrop-filter:blur(8px) saturate(140%);color:#FFFFFF!important;text-shadow:0 1px 2px rgba(6,14,28,.35)}
+.vs-award{position:absolute;left:10px;bottom:10px;z-index:2;display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;background:#E7A11C;color:#13233F;font-size:11.5px;font-weight:700;letter-spacing:.02em;line-height:1;white-space:nowrap;pointer-events:none;box-shadow:0 4px 12px rgba(6,14,28,.25)}
+.vs-award svg{flex:none}
+/* hero-video-v2 2026-11-25 */
+.hero-vid{object-position:68% 50%}
 
 /* natural 2026-11-25: lighter radius, fewer boxes and badges on the earlier design */
 section.sec{border-top:0!important}
@@ -471,5 +509,8 @@ section.sec{border-top:0!important}
 .cred{background:none!important;border:0!important;border-top:2px solid #13233F!important;border-radius:0!important;padding:18px 0 0!important}
 .wr-n{display:none!important}
 .tour{border-radius:10px!important}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.acc{color:#B07A06}
+.vs .acc{color:#F3C664}
 
 body{margin:0}
