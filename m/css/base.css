@@ -44,10 +44,6 @@ a.card,a.pcard,a.scard,a.icard,a.acard,a.fcard,a.ccard,a.prog,a.post,a.tl-card,a
   *,*::before,*::after{transition-duration:1ms!important;animation-duration:1ms!important;animation-iteration-count:1!important}
 }
 
-/* Banner badge + shorter banner on task pages (2026-11-16) */
-.pb-badge{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;margin-bottom:10px;border-radius:999px;background:rgba(13,25,46,.35);border:1px solid rgba(255,255,255,.45);color:#FFFFFF;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.pb-in.pb-sm{min-height:250px}
-
 body{margin:0;background:#F1F4F8;color:#243044;font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
 a{color:#1F3659}a:hover{color:#13233F}
 h1,h2,h3,h4{color:#1A2740;margin:0;line-height:1.2;letter-spacing:-0.01em;text-wrap:balance}
@@ -89,6 +85,10 @@ button,input,select,textarea{font-family:inherit}
 .field{display:flex;flex-direction:column;gap:6px}.field label{font-size:15px;font-weight:600;color:#1A2740}
 .input{min-height:46px;padding:0 14px;border:1px solid #CBD3DF;border-radius:8px;background:#FFFFFF;color:#1A2740;font-size:16px;box-sizing:border-box;width:100%}
 .faq{background:#FFFFFF;border:1px solid #DCE2EB;border-radius:12px}
+
+/* Banner badge + shorter banner on task pages (2026-11-16) */
+.pb-badge{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;margin-bottom:10px;border-radius:999px;background:rgba(13,25,46,.35);border:1px solid rgba(255,255,255,.45);color:#FFFFFF;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pb-in.pb-sm{min-height:250px}
 
 body{margin:0;background:#F1F4F8;color:#243044;font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
 a{color:#1F3659}a:hover{color:#13233F}
