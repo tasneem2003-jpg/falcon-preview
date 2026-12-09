@@ -574,7 +574,10 @@
   if (!h) return;
   function place() {
     var open = document.querySelector(".fw-menu .dd.is-open .dd-menu");
-    if (open) { var r = h.getBoundingClientRect(), z = r.height / (h.offsetHeight || r.height || 1); open.style.top = Math.max(0, r.bottom / z) + "px"; }
+    if (!open) return;
+    // 2026-12-09: while the header is moved with transform (calm shrink / white on scroll) it is the panel's containing block, so the panel sits at the header's own height
+    if (getComputedStyle(h).transform !== "none") { open.style.top = h.offsetHeight + "px"; return; }
+    var r = h.getBoundingClientRect(), z = r.height / (h.offsetHeight || r.height || 1); open.style.top = Math.max(0, r.bottom / z) + "px";
   }
   document.addEventListener("click", function () { requestAnimationFrame(place); });
   document.addEventListener("keydown", function () { requestAnimationFrame(place); });

@@ -30,18 +30,18 @@
 <div><div style="background: rgb(241, 244, 248);">
   <div><header class="fw" style="font-family: Inter, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; line-height: 1.4;">
   <style>
-    /* School alert (2026-11-15): one calm notice above the header on every page, only until its end date (js/site.js removes it after).
+    /* School alert (2026-11-15; navy, option A chosen by the user 2026-11-16): one calm notice above the header on every page, only until its end date (js/site.js removes it after).
        It scrolls away with the page; the header still sticks. Change the text and the date in ALERT below. */
-    .fa-alert{background:#FFF6E0;border-bottom:1px solid #EED39A;color:#3D2E0A;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-    .fa-alert-in{max-width:1224px;margin:0 auto;padding:10px 24px;box-sizing:border-box;display:flex;align-items:center;gap:6px 12px;min-height:44px;font-size:15px;line-height:1.45}
-    .fa-alert-ic{flex:none;color:#B4740A}
-    .fa-alert p{margin:0;flex:1 1 auto;min-width:0}
-    .fa-alert b{font-weight:700;color:#1A2740}
-    .fa-alert-go{flex:none;display:inline-flex;align-items:center;min-height:32px;font-weight:700;color:#7A4F00;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-    .fa-alert-go:hover{color:#1A2740}
+    .fa-alert{background:#13233F;color:#DCE4F0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .fa-alert-in{max-width:1224px;margin:0 auto;padding:6px 24px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:6px 10px;min-height:38px;font-size:14.5px;line-height:1.45}
+    .fa-alert-ic{flex:none;width:18px;height:18px;color:#F3C664}
+    .fa-alert p{margin:0;flex:0 1 auto;min-width:0}
+    .fa-alert b{font-weight:700;color:#FFFFFF}
+    .fa-alert-go{flex:none;display:inline-flex;align-items:center;min-height:32px;font-weight:700;color:#F3C664;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+    .fa-alert-go:hover{color:#FFFFFF}
     .fa-alert-go:focus-visible{outline:3px solid #E7A11C;outline-offset:2px;border-radius:4px}
     .fa-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-    div:has(> .fa-alert){top:calc(-1 * var(--fa-alert-h, 45px))!important}
+    div:has(> .fa-alert){top:calc(-1 * var(--fa-alert-h, 38px))!important}
     .fw{position:relative;height:92px;background:#FFFFFF;box-shadow:0 6px 16px rgba(19,35,63,.08);z-index:40}
     .fw a{text-decoration:none}
     .fw-logo{position:absolute;left:max(38px, calc(50% - 598px));top:15px;display:block;line-height:0;z-index:2}
@@ -72,7 +72,7 @@
     /* Full-width menu panel (2026-11-15). It opens under the header across the whole screen. */
     .fw-menu .dd-menu{position:fixed;left:0;right:0;top:92px;z-index:50;display:block;visibility:hidden;opacity:0;transform:translateY(-10px);transition:opacity .18s ease-in,transform .18s ease-in,visibility 0s linear .18s;background:#F6F8FB;border-top:1px solid #E6EAF1;overflow:hidden;box-shadow:0 0 0 100vmax #0D192E;clip-path:inset(0 0 -100vmax 0)}
     /* ↑ the page below the open panel is covered by SOLID navy (the user, 2026-11-15: no see-through veil, so the page behind never shows and nobody mixes up which page they are on); the header stays clear. A click on the veil, Esc, or a second click on the same item closes it (js/site.js). */
-    .fw.fw-compact .fw-menu .dd-menu{top:64px}
+    .fw.fw-compact .fw-menu .dd-menu{top:92px}
     .fw-menu .dd.is-open .dd-menu,html:not(.js-menu) .fw-menu .dd:focus-within .dd-menu{visibility:visible;opacity:1;transform:translateY(0);transition:opacity .28s cubic-bezier(0,0,.3,1),transform .36s cubic-bezier(0,0,.3,1),visibility 0s}
     /* switching from one open panel to another swaps at once, so the veil never doubles up */
     .fw-menu.dd-swap .dd-menu{transition:none!important}
@@ -85,7 +85,7 @@
     .dd-desc{margin:0;max-width:250px;font-size:15.5px;line-height:1.55;color:#C6CEDB}
     .dd-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 44px;align-content:start}
     .dd-col{display:flex;flex-direction:column;min-width:0}
-    .dd-head{margin:0 0 10px;padding-bottom:12px;border-bottom:1px solid #CBD3DF;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.01em;color:#13233F}
+    .dd-head{margin:0 0 10px;padding-bottom:12px;border-bottom:1px solid #CBD3DF;white-space:nowrap;font-size:clamp(17px,1.5vw,20px);line-height:1.2;font-weight:600;letter-spacing:-.01em;color:#13233F}
     .fw-menu .dd-menu .dd-col a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:46px;padding:7px 0;color:#1A2740;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.3;background:none;border-radius:0}
     .fw-menu .dd-menu .dd-col a small{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:#5E6878}
     .fw-menu .dd-menu .dd-col a:hover,.fw-menu .dd-menu .dd-col a:focus-visible{color:#B4740A;background:none}
@@ -100,26 +100,42 @@
     .fw a:focus-visible{outline:3px solid #E7A11C;outline-offset:2px;border-radius:6px}
     @media (prefers-reduced-motion:reduce){.fw a,.fw-menu .dd-menu{transition:none!important}}
 
-    /* Sticky header that shrinks on scroll, like sidwell.edu (2026-11-12): after ~80px of scroll the same white header with the wave and the colour logo just gets smaller (92px to 64px, logo 62px to 44px) in 0.3s ease. Nothing changes colour or swaps; only the small quick links fade away. js/site.js adds .fw-compact. */
+    /* Sticky header that shrinks on scroll, calm version (2026-12-07, live on WordPress as Code Snippet #31): after ~80px of scroll the whole header slides up 28px as one piece (transform only, one .32s timing), so the visible bar is 64px. The logo scales 62px to 44px with the same timing, and the small quick links fade out under it. The wrapper keeps its height, so the page never shifts. js/site.js adds .fw-compact. */
     :root{--fa-hdr:64px}
-    div:has(> header.fw){position:sticky;top:0;z-index:60;transition:margin-bottom .3s ease}
-    div:has(> header.fw.fw-compact){margin-bottom:28px}
-    .fw{transition:height .3s ease,box-shadow .3s ease}
-    .fw-logo{transition:top .3s ease}
-    .fw-logo img{transition:height .3s ease}
+    div:has(> header.fw){position:sticky;top:0;z-index:60;pointer-events:none}
+    .fw{pointer-events:auto;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s cubic-bezier(.2,.7,.2,1)}
+    .fw-logo{transform-origin:0 0;transition:transform .32s cubic-bezier(.2,.7,.2,1)}
     .fw-logo .fw-logo-w{display:none}
-    .fw-quick{transition:opacity .2s ease,visibility .2s}
-    .fw-wing,.fw-nav{transition:height .3s ease}
-    .fw.fw-compact{height:64px;box-shadow:0 6px 18px rgba(19,35,63,.14)}
-    .fw-compact .fw-logo{top:10px}
-    .fw-compact .fw-logo img{height:44px}
-    .fw-compact .fw-quick{opacity:0;visibility:hidden;pointer-events:none}
+    .fw-quick{transition:opacity .24s cubic-bezier(.2,.7,.2,1) .06s,visibility 0s linear 0s}
+    .fw.fw-compact{transform:translate3d(0,-28px,0);box-shadow:0 6px 18px rgba(19,35,63,.14)}
+    .fw-compact .fw-logo{transform:translate3d(0,23px,0) scale(.7097)}
+    .fw-compact .fw-quick{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s linear,visibility 0s linear .16s}
+    /* White on scroll (option A, chosen by the user 2026-12-09; canvas first, not on WordPress yet).
+       After scrolling, the whole header turns plain white: the navy wave and gold edge fade out, the menu text turns navy, a light line + soft shadow separate it from the page.
+       Everything changes TOGETHER in one .32s timing with the same curve as the shrink, so it reads as one calm step (NN/g: opaque header, minimal motion, no jumps).
+       Wide screens only: at 1100px and below the navy slant with the white Menu button stays. */
+    @media (min-width:1101px){
+      .fw-wing svg,.fw-line{transition:opacity .32s cubic-bezier(.2,.7,.2,1)}
+      .fw-flat{transition:background-color .32s cubic-bezier(.2,.7,.2,1),border-top-color .32s cubic-bezier(.2,.7,.2,1)}
+      .fw-nav{transition:height .32s cubic-bezier(.2,.7,.2,1)}
+      .fw-top{transition:color .32s cubic-bezier(.2,.7,.2,1)}
+      .fw-menu .dd + .dd::before{transition:background-color .32s cubic-bezier(.2,.7,.2,1)}
+      .fw.fw-compact{box-shadow:0 1px 0 #E3E8EF,0 8px 22px rgba(19,35,63,.08)}
+      .fw-compact .fw-wing svg,.fw-compact .fw-line{opacity:0}
+      .fw-compact .fw-flat{background-color:transparent;border-top-color:transparent}
+      .fw-compact .fw-nav{height:64px}
+      .fw.fw-compact .fw-top{color:#13233F!important}
+      .fw.fw-compact .fw-top[data-cur="page"]{color:#8A5A00!important}
+      .fw.fw-compact .fw-top:hover,.fw.fw-compact .fw-menu .dd.is-open .fw-top{color:#8A5A00!important}
+      .fw.fw-compact .fw-menu:has(.dd.is-open) .dd:not(.is-open) .fw-top:not(:hover){color:#13233F!important}
+      .fw-compact .fw-menu .dd + .dd::before{background-color:#CBD3DF}
+    }
     .jump,.tu-bar{top:var(--fa-hdr)!important}
     .toc,.side{top:calc(var(--fa-hdr) + 16px)!important}
     .fq-head{top:calc(var(--fa-hdr) + 24px)!important}
     @media (max-width:1100px){
-      div:has(> header.fw.fw-compact){margin-bottom:20px}
-      .fw-compact .fw-wing,.fw-compact .fw-nav{height:64px}
+      .fw.fw-compact{transform:translate3d(0,-20px,0)}
+      .fw-compact .fw-logo{transform:translate3d(0,18px,0) scale(.7333)}
     }
     @media (prefers-reduced-motion:reduce){div:has(> header.fw),.fw,.fw *{transition:none!important;animation:none!important}}
     @media (max-width:1240px){.fw-top{padding:0 9px;font-size:14px;letter-spacing:0}.fw-nav{gap:14px}}
@@ -151,7 +167,7 @@
     <nav class="fw-menu" aria-label="Main">
       
         <div class="dd">
-          <button class="fw-top" type="button" aria-expanded="false" aria-controls="dd-about" style="color: rgb(255, 255, 255);">About Us<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+          <button class="fw-top" data-cur="false" type="button" aria-expanded="false" aria-controls="dd-about" style="color: rgb(255, 255, 255);">About Us<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
           
             <div class="dd-menu" id="dd-about" role="group" aria-label="About Us pages">
               <div class="dd-in">
@@ -203,7 +219,7 @@
         </div>
       
         <div class="dd">
-          <button class="fw-top" type="button" aria-expanded="false" aria-controls="dd-academics" style="color: rgb(255, 255, 255);">Academics<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+          <button class="fw-top" data-cur="false" type="button" aria-expanded="false" aria-controls="dd-academics" style="color: rgb(255, 255, 255);">Academics<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
           
             <div class="dd-menu" id="dd-academics" role="group" aria-label="Academics pages">
               <div class="dd-in">
@@ -259,7 +275,7 @@
         </div>
       
         <div class="dd">
-          <button class="fw-top" type="button" aria-expanded="false" aria-controls="dd-admissions" style="color: rgb(255, 255, 255);">Admissions<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+          <button class="fw-top" data-cur="false" type="button" aria-expanded="false" aria-controls="dd-admissions" style="color: rgb(255, 255, 255);">Admissions<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
           
             <div class="dd-menu" id="dd-admissions" role="group" aria-label="Admissions pages">
               <div class="dd-in">
@@ -296,7 +312,7 @@
         </div>
       
         <div class="dd">
-          <button class="fw-top" type="button" aria-expanded="false" aria-controls="dd-community" style="color: rgb(231, 161, 28);">Community<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+          <button class="fw-top" data-cur="page" type="button" aria-expanded="false" aria-controls="dd-community" style="color: rgb(231, 161, 28);">Community<svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
           
             <div class="dd-menu" id="dd-community" role="group" aria-label="Community pages">
               <div class="dd-in">
