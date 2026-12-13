@@ -78,9 +78,12 @@
     .dd-menu::before,.dd-menu::after{content:"";position:absolute;top:0;bottom:0;left:0;width:calc(max(24px, (100% - 1224px) / 2) + 384px);clip-path:polygon(0 0,100% 0,calc(100% - 132px) 100%,0 100%)}
     .dd-menu::before{background:#E7A11C;width:calc(max(24px, (100% - 1224px) / 2) + 388px)}
     .dd-menu::after{background:#13233F}
-    /* menu-gold-line 2026-12-13: the panel's gold edge joins the header's gold line, no light hairline */
-    .fw-menu .dd-menu{margin-top:-3px;border-top:0}
-    .dd-menu::after{top:3px}
+    /* menu-gold-line 2026-12-13 (v2): the panel's edge is the same soft S-curve as the header wave; the bar's navy flows into the panel; gold runs under the bar and down the curve */
+    html body .fw-menu .dd-menu{border-top:0;background:linear-gradient(#E7A11C,#E7A11C) 0 0/100% 3px no-repeat,#F6F8FB}
+    html body .dd-menu::before,html body .dd-menu::after{clip-path:none;width:calc(max(24px, (100% - 1224px) / 2) + 384px)}
+    html body .dd-menu::after{-webkit-mask:linear-gradient(#000,#000) 0 0/calc(100% - 131px) 100% no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H132C74 0 58 100 0 100Z'/%3E%3C/svg%3E") 100% 0/132px 100% no-repeat;mask:linear-gradient(#000,#000) 0 0/calc(100% - 131px) 100% no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H132C74 0 58 100 0 100Z'/%3E%3C/svg%3E") 100% 0/132px 100% no-repeat}
+    html body .dd-menu::before{z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 100' preserveAspectRatio='none'%3E%3Cpath d='M132 0C74 0 58 100 0 100' fill='none' stroke='%23E7A11C' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 100% 0/132px 100% no-repeat}
+    @media (max-width:1300px){html body .dd-menu::before,html body .dd-menu::after{width:calc(max(24px, (100% - 1224px) / 2) + 330px)}}
     .dd-in{position:relative;z-index:1;max-width:1224px;margin:0 auto;padding:46px 24px 52px;box-sizing:border-box;display:grid;grid-template-columns:330px minmax(0,1fr);gap:0 92px;min-height:330px}
     .dd-intro{display:flex;flex-direction:column;gap:14px;padding-right:40px}
     .dd-title{margin:0;font-size:44px;line-height:1.05;font-weight:700;letter-spacing:-.02em;color:#FFFFFF}
