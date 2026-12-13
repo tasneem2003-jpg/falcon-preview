@@ -77,6 +77,9 @@
     .dd-menu::before,.dd-menu::after{content:"";position:absolute;top:0;bottom:0;left:0;width:calc(max(24px, (100% - 1224px) / 2) + 384px);clip-path:polygon(0 0,100% 0,calc(100% - 132px) 100%,0 100%)}
     .dd-menu::before{background:#E7A11C;width:calc(max(24px, (100% - 1224px) / 2) + 388px)}
     .dd-menu::after{background:#13233F}
+    /* menu-gold-line 2026-12-13: the panel's gold edge joins the header's gold line, no light hairline */
+    .fw-menu .dd-menu{margin-top:-3px;border-top:0}
+    .dd-menu::after{top:3px}
     .dd-in{position:relative;z-index:1;max-width:1224px;margin:0 auto;padding:46px 24px 52px;box-sizing:border-box;display:grid;grid-template-columns:330px minmax(0,1fr);gap:0 92px;min-height:330px}
     .dd-intro{display:flex;flex-direction:column;gap:14px;padding-right:40px}
     .dd-title{margin:0;font-size:44px;line-height:1.05;font-weight:700;letter-spacing:-.02em;color:#FFFFFF}
