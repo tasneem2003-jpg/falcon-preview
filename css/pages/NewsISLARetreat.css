@@ -72,8 +72,8 @@
 
 body{margin:0}
 
-/* ISLA article (canvas board NewsISLARetreat, 2026-12-14) */
-/* ISLA Leadership Retreat story (2026-12-14, v2): wide video under the headline, guest highlights with icons, navy closing block */
+/* ISLA article (canvas board NewsISLARetreatShort, the version chosen for the site, 2026-12-14) */
+/* SHORTENED COPY (2026-12-14, for comparison with NewsISLARetreat) — ISLA Leadership Retreat story (2026-12-14, v2): wide video under the headline, guest highlights with icons, navy closing block */
 .art-eye{margin:0;font-size:14.5px;font-weight:700;color:#8A5A00}
 .isla-vid{width:100%;max-width:640px;align-self:center;margin:4px 0 6px;display:flex;flex-direction:column;gap:10px}
 .isla-vid figcaption{font-size:14px;line-height:1.5;color:#5E6878}
@@ -82,8 +82,6 @@ body{margin:0}
 .saw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .saw-i{padding:20px 20px 22px;background:#F6F8FB;border:1px solid #E3E8EF;border-radius:14px;display:flex;flex-direction:column;gap:6px}
 .saw-ic{width:44px;height:44px;margin-bottom:8px;border-radius:12px;background:#FDF1D8;color:#8A5A00;display:inline-flex;align-items:center;justify-content:center}
-.saw-i:last-child{grid-column:1 / -1;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 18px;align-items:start}
-.saw-i:last-child .saw-ic{grid-row:1 / span 2;margin-bottom:0}
 .art-body .saw-i h3{margin:0;font-size:17px;font-weight:700;line-height:1.35;color:#1A2740}
 .art-body .saw-i p{font-size:15.5px;line-height:1.6;color:#3D4A60}
 .saw-i a{font-weight:600;color:#1F3659;text-underline-offset:3px}

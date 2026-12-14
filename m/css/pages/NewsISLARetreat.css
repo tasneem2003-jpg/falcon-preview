@@ -104,8 +104,8 @@
 
 body{margin:0}
 
-/* ISLA article (canvas board NewsISLARetreat, 2026-12-14) */
-/* ISLA Leadership Retreat story, phone (2026-12-14, v2) */
+/* ISLA article (canvas board NewsISLARetreatShort, the version chosen for the site, 2026-12-14) */
+/* SHORTENED COPY (2026-12-14, for comparison with NewsISLARetreat) — ISLA Leadership Retreat story, phone (2026-12-14, v2) */
 .art-eye{margin:0;font-size:13.5px;font-weight:700;color:#8A5A00}
 .isla-vid{margin:2px 0 4px;display:flex;flex-direction:column;gap:8px}
 .isla-vid figcaption{font-size:13.5px;line-height:1.45;color:#5E6878}
