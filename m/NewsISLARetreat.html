@@ -93,7 +93,7 @@ div:has(> .mx > header.hb.hb-compact){margin-bottom:52px}
           <p class="art-deck">On December 4, 2026, Falcon Academy welcomed school leaders from the ISLA Leadership Retreat 2026 to our Ashburn campus. Here is what they shared after meeting our students.</p>
         </header>
         <figure class="isla-vid">
-          <div class="vbox"><video controls playsinline preload="metadata" poster="assets/img/isla-retreat-title-bright-w854.jpg" aria-label="Video: ISLA Leadership Retreat 2026 at Falcon Academy (2:12)"><source src="https://files.leadconnectorhq.com/file/6b1fd61090e1a6aac9e7a731/esla-4.mp4" type="video/mp4"></video></div>
+          <div class="vbox"><video playsinline preload="metadata" poster="assets/img/isla-retreat-aerial-w854.jpg" aria-label="Video: ISLA Leadership Retreat 2026 at Falcon Academy (2:12)"><source src="https://files.leadconnectorhq.com/file/6b1fd61090e1a6aac9e7a731/esla-4.mp4" type="video/mp4"></video><button type="button" class="vstart" aria-label="Play video: ISLA Leadership Retreat 2026 at Falcon Academy (2:12)"><span class="vstart-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"></path></svg></span><span class="vstart-t" aria-hidden="true">2:12</span></button></div>
           <figcaption>Retreat guests share their reflections after touring Falcon Academy’s Ashburn campus. (2:12)</figcaption>
         </figure>
         <div class="art-body">
@@ -183,6 +183,7 @@ div:has(> .mx > header.hb.hb-compact){margin-bottom:52px}
     <p class="fine">*Only schools authorized by the IB Organization can offer its programmes. Candidate status gives no guarantee that authorization will be granted.</p>
     <p class="fine">© 2026 Falcon Academy. Admits students without discrimination.</p>
   </footer></div></div></div></div>
+<script>document.querySelectorAll(".vbox").forEach(function(b){var v=b.querySelector("video"),s=b.querySelector(".vstart");if(!v||!s)return;function go(){if(s.parentNode)s.parentNode.removeChild(s);v.controls=true;}s.addEventListener("click",function(){go();var p=v.play();if(p&&p.catch)p.catch(function(){});});v.addEventListener("play",go);});</script>
 <script src="js/site.js" defer></script>
 </body>
 </html>

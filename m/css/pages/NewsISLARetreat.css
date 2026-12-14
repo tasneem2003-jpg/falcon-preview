@@ -124,3 +124,9 @@ body{margin:0}
 .isla-motto b{color:#F0C267;font-weight:700}
 .isla-acts{margin-top:6px;display:flex;flex-direction:column;gap:10px}
 .isla-acts .btn{width:100%;min-height:48px}
+/* Play button (2026-12-14): same gold button and time chip as the campus videos on Home; no player controls until it starts */
+.vstart{position:absolute;inset:0;z-index:2;display:block;padding:0;border:0;margin:0;background:transparent;cursor:pointer;font:inherit}
+.vstart-ic{position:absolute;top:50%;left:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:#E7A11C;color:#13233F;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(9,22,43,.3)}
+.vstart-ic svg{width:24px;height:24px;margin-left:3px}
+.vstart:focus-visible{outline:3px solid #E7A11C;outline-offset:-3px;border-radius:12px}
+.vstart-t{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:6px;background:rgba(8,18,34,.86);color:#FFFFFF;font-size:12px;font-weight:700}
