@@ -124,9 +124,3 @@ body{margin:0}
 .isla-motto b{color:#F0C267;font-weight:700}
 .isla-acts{margin-top:6px;display:flex;flex-direction:column;gap:10px}
 .isla-acts .btn{width:100%;min-height:48px}
-/* Play button over the cover (2026-12-14): centred; the cover title is live text above it; video starts only when tapped */
-.vstart{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:0;border:0;margin:0;background:linear-gradient(180deg,rgba(13,31,60,.45) 0%,rgba(13,31,60,.12) 50%,rgba(13,31,60,.28) 100%);cursor:pointer;font:inherit;color:#1A2740}
-.vstart-h{position:absolute;left:6%;right:6%;top:9%;color:#FFFFFF;font-size:15px;font-weight:600;line-height:1.25;text-align:center;text-wrap:balance;text-shadow:0 1px 10px rgba(9,22,43,.6)}
-.vstart-ic{width:48px;height:48px;margin-top:22px;border-radius:50%;background:rgba(255,255,255,.96);display:inline-flex;align-items:center;justify-content:center;padding-left:4px;box-sizing:border-box;box-shadow:0 8px 22px -8px rgba(9,22,43,.55)}
-.vstart:focus-visible{outline:3px solid #F0C267;outline-offset:-3px;border-radius:12px}
-.vstart-t{position:absolute;left:10px;bottom:10px;padding:3px 8px;border-radius:999px;background:rgba(13,31,60,.72);color:#FFFFFF;font-size:12px;font-weight:600;line-height:1.4}
