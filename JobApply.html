@@ -102,6 +102,14 @@
     .fw-menu .dd-menu .dd-col a{font-size:14px;min-height:40px;padding:5px 0;gap:1px}
     .fw-menu .dd-menu .dd-col a small{font-size:12px}
     .fw-menu .dd-menu .dd-col a.dd-sub{font-size:13.5px}
+    /* menu-basis 2026-12-16: light menu like the BASIS example (title left, plain links right) */
+    html body .dd-menu .dd-head.dd-head{display:none!important}
+    html body .dd-menu .dd-intro .dd-desc{display:none}
+    html body .fw-menu .dd-menu .dd-col a small{display:none}
+    html body .fw-menu .dd-menu .dd-col a{min-height:0;padding:9px 0;font-size:16px;font-weight:400;letter-spacing:.01em;line-height:1.35}
+    html body .fw-menu .dd-menu .dd-col a.dd-sub{padding-left:0;font-size:16px}
+    html body .fw-menu .dd-menu .dd-col a.dd-sub::before{display:none}
+    html body .dd-menu .dd-in{min-height:0;padding-top:40px;padding-bottom:44px;align-items:start}
     @media (max-width:1300px){.dd-in{grid-template-columns:280px minmax(0,1fr);gap:0 64px}.dd-title{font-size:38px}.dd-cols{gap:0 32px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.dd-menu::before,.dd-menu::after{width:calc(max(24px, (100% - 1224px) / 2) + 330px)}.dd-menu::before{width:calc(max(24px, (100% - 1224px) / 2) + 334px)}}
     .fw-apply{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border-radius:8px;background:#E7A11C;color:#13233F;font-size:14.5px;font-weight:700;white-space:nowrap;transition:background .3s ease}
     .fw-apply:hover{background:#D48F0E;color:#13233F}
