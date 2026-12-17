@@ -78,7 +78,7 @@ button,input,select,textarea{font-family:inherit}
 .fact h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6478}
 .fact p{font-size:16px;line-height:1.45;color:#1A2740;font-weight:600;margin-top:4px}
 .fact small{display:block;font-size:14px;font-weight:500;color:#5E6878;margin-top:2px}
-.jump{position:sticky;top:0;z-index:30;background:#F6F8FB;display:flex;gap:4px 26px;overflow-x:auto;border-bottom:1px solid #DCE2EB;scrollbar-width:none;box-shadow:0 6px 12px -10px rgba(19,35,63,.25)}
+.jump{position:static;z-index:30;background:#F6F8FB;display:flex;gap:4px 26px;overflow-x:auto;border-bottom:1px solid #DCE2EB;scrollbar-width:none;box-shadow:0 6px 12px -10px rgba(19,35,63,.25)}
 .jump a{position:relative;flex:none;display:inline-flex;align-items:center;min-height:52px;font-size:15px;font-weight:600;color:#5E6878;text-decoration:none;box-sizing:border-box;white-space:nowrap;transition:color .2s ease}
 .jump a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#E7A11C;transform:scaleX(0);transform-origin:left center;transition:transform .3s ease}
 .jump a:hover{color:#1A2740}

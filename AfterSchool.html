@@ -97,7 +97,7 @@
     .fw-menu .dd-menu .dd-col a:hover,.fw-menu .dd-menu .dd-col a:focus-visible{color:#B4740A;background:none}
     .fw-menu .dd-menu .dd-col a.dd-sub{padding-left:16px;font-size:14.5px;position:relative}
     .fw-menu .dd-menu .dd-col a.dd-sub::before{content:"";position:absolute;left:2px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#C3CBD8}
-    .fw-menu .dd-menu .dd-col a.dd-wrap{max-width:250px}
+    .fw-menu .dd-menu .dd-col a.dd-wrap{max-width:none;contain:inline-size;text-wrap:balance}
     .fw-menu .dd-menu .dd-col a small:empty{display:none}
     /* menu-compact 2026-12-16 */
     .fw-menu .dd-menu .dd-col a{font-size:14px;min-height:40px;padding:5px 0;gap:1px}
@@ -1125,7 +1125,7 @@ html body .fw-menu .dd-menu .dd-col a.dd-sub::before{display:none!important}
     .fq-band .fq-list > .fq-group:first-child{padding-top:4px}
     .fq-sep{border-top:1px solid #DCE2EB;padding-top:32px}
     @media (max-width:860px){.fq-band{margin-top:40px;padding:22px 18px 8px!important;border-radius:14px}}
-    .fq-head{display:flex;flex-direction:column;gap:8px;position:sticky;top:24px}
+    .fq-head{display:flex;flex-direction:column;gap:8px;position:static;}
     .fq-head h2{font-size:32px;font-weight:700}
     .fq-head p{font-size:17px}
     .fq-list{border-top:1px solid #DCE2EB}

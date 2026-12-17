@@ -18,7 +18,7 @@
 .fcard p{font-size:14.5px;line-height:1.55;color:#4B5566}
 .fcard .more{margin-top:auto;font-size:14.5px}
 .layout{display:flex;flex-wrap:wrap;align-items:flex-start;gap:28px 40px}
-.side{flex:1 1 220px;max-width:260px;position:sticky;top:16px;display:flex;flex-direction:column;gap:2px}
+.side{flex:1 1 220px;max-width:260px;position:static;display:flex;flex-direction:column;gap:2px}
 .side .lbl{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5A6478;padding:0 12px 8px}
 .side a{display:flex;align-items:center;gap:10px;min-height:40px;padding:0 12px;border-radius:8px;color:#5E6878;font-size:14.5px;font-weight:600;text-decoration:none}
 .side a:hover{color:#1A2740;background:#F1F4F8}

@@ -53,7 +53,7 @@
 .open-note h3{font-size:18px;font-weight:700}
 .open-note p{font-size:15.5px;line-height:1.6;color:#3D4A60}
 .apply-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
-.apply-side{display:flex;flex-direction:column;gap:18px;position:sticky;top:108px}
+.apply-side{display:flex;flex-direction:column;gap:18px;position:static;}
 .contact-card{background:#13233F;color:#FFFFFF;border-radius:18px;padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px}
 .contact-card h3{color:#FFFFFF;font-size:19px;font-weight:700}
 .contact-card p{color:#C9D2E0;font-size:15px;line-height:1.55}
