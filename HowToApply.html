@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/fit.css">
 <link rel="stylesheet" href="css/pages/HowToApply.css">
-<style>.btn-static{pointer-events:none;cursor:default}</style>
+<style>.btn-static{pointer-events:none;cursor:default;opacity:.5} .pb-acts .enroll-note{flex-basis:100%;margin:2px 0 0;font-size:15px;line-height:1.4;font-weight:500;color:#5E6878} .enroll-note svg{display:inline-block;vertical-align:-3px;margin-right:7px;color:#1F3659}</style>
 </head>
 <body>
 <div><div style="background: rgb(255, 255, 255);">
@@ -388,8 +388,9 @@
       </div>
       <div class="pb-intro">
         <p class="pb-lede">Falcon Academy is now accepting applications for the 2026–2027 school year, from Kindergarten to Grade 12. We’re thrilled you’re exploring Falcon for your child. The application is simple, and our admissions team is here to answer your questions at every step.</p>
-        <div class="pb-acts"><span class="btn btn-gold btn-lg btn-static">Enrollment</span>
-          <span class="btn btn-outline btn-lg btn-static">Re-enrollment</span></div>
+        <div class="pb-acts"><span class="btn btn-gold btn-lg btn-static" aria-disabled="true">New Enrollment</span>
+          <span class="btn btn-outline btn-lg btn-static" aria-disabled="true">Re-enrollment</span>
+          <p class="enroll-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>Enrollment opens January 1, 2027.</p></div>
       </div>
     </div>
   </section>
