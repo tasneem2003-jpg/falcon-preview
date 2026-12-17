@@ -110,6 +110,11 @@
     html body .fw-menu .dd-menu .dd-col a.dd-sub{padding-left:0;font-size:16px}
     html body .fw-menu .dd-menu .dd-col a.dd-sub::before{display:none}
     html body .dd-menu .dd-in{min-height:0;padding-top:40px;padding-bottom:44px;align-items:start}
+    /* menu-grades 2026-12-17: only grade ranges stay under an item (lighter, a bit smaller); campus sub-items smaller and indented */
+    html body .fw-menu .dd-menu .dd-col a small{display:block;font-size:12.5px;font-weight:400;letter-spacing:0;color:#8A93A3;margin-top:1px}
+    html body .fw-menu .dd-menu .dd-col a small:empty{display:none}
+    html body .fw-menu .dd-menu .dd-col a.dd-sub{padding-left:18px;font-size:14.5px;position:relative}
+    html body .fw-menu .dd-menu .dd-col a.dd-sub::before{display:block;content:"";position:absolute;left:3px;top:16px;margin-top:0;width:5px;height:5px;border-radius:50%;background:#C3CBD8}
     @media (max-width:1300px){.dd-in{grid-template-columns:280px minmax(0,1fr);gap:0 64px}.dd-title{font-size:38px}.dd-cols{gap:0 32px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.dd-menu::before,.dd-menu::after{width:calc(max(24px, (100% - 1224px) / 2) + 330px)}.dd-menu::before{width:calc(max(24px, (100% - 1224px) / 2) + 334px)}}
     .fw-apply{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border-radius:8px;background:#E7A11C;color:#13233F;font-size:14.5px;font-weight:700;white-space:nowrap;transition:background .3s ease}
     .fw-apply:hover{background:#D48F0E;color:#13233F}
@@ -193,35 +198,35 @@
                     <div class="dd-col">
                       <p class="dd-head">Our School</p>
                       
-                        <a class="" href="OurStory.html">Our Story<small>How Falcon began</small></a>
+                        <a class="" href="OurStory.html">Our Story<small></small></a>
                       
-                        <a class="" href="Leadership.html">Leadership<small>Who leads the school</small></a>
+                        <a class="" href="Leadership.html">Leadership<small></small></a>
                       
-                        <a class="" href="Faculty.html">Faculty &amp; Staff<small>Meet our teachers</small></a>
+                        <a class="" href="Faculty.html">Faculty &amp; Staff<small></small></a>
                       
-                        <a class="" href="ParentVoices.html">Share Your Story<small>Parent voices</small></a>
+                        <a class="" href="ParentVoices.html">Share Your Story<small></small></a>
                       
-                        <a class="" href="News.html">News<small>Announcements and stories</small></a>
+                        <a class="" href="News.html">News<small></small></a>
                       
                     </div>
                   
                     <div class="dd-col">
                       <p class="dd-head">Our Campuses</p>
                       
-                        <a class="" href="Campuses.html">Our Campuses<small>Both campuses at a glance</small></a>
-                      
-                        <a class="dd-sub" href="AshburnCampus.html">Ashburn Campus<small>G6 – G12</small></a>
+                        <a class="" href="Campuses.html">Our Campuses<small></small></a>
                       
                         <a class="dd-sub" href="ChantillyCampus.html">Chantilly Campus<small>KG – G5</small></a>
+                      
+                        <a class="dd-sub" href="AshburnCampus.html">Ashburn Campus<small>G6 – G12</small></a>
                       
                     </div>
                   
                     <div class="dd-col">
                       <p class="dd-head">Connect with Us</p>
                       
-                        <a class="" href="Careers.html">Careers<small>Teach and work at Falcon</small></a>
+                        <a class="" href="Careers.html">Careers<small></small></a>
                       
-                        <a class="" href="Contact.html">Contact Us<small>Questions, feedback and visits</small></a>
+                        <a class="" href="Contact.html">Contact Us<small></small></a>
                       
                     </div>
                   
@@ -256,28 +261,28 @@
                     <div class="dd-col">
                       <p class="dd-head">Academic Excellence</p>
                       
-                        <a class="" href="Accreditation.html">Accreditation<small>IB · Cognia</small></a>
+                        <a class="" href="Accreditation.html">Accreditation<small></small></a>
                       
-                        <a class="" href="DualEnrollment.html">Dual Enrollment<small>College credit with NOVA</small></a>
+                        <a class="" href="DualEnrollment.html">Dual Enrollment<small></small></a>
                       
-                        <a class="" href="APCourses.html">AP Courses<small>College Board approved</small></a>
+                        <a class="" href="APCourses.html">AP Courses<small></small></a>
                       
-                        <a class="" href="AssociateDegree.html">Associate Degree<small>Pathway with NOVA</small></a>
+                        <a class="" href="AssociateDegree.html">Associate Degree<small></small></a>
                       
-                        <a class="" href="AcademicSupport.html">Academic Support<small>Help for every learner</small></a>
+                        <a class="" href="AcademicSupport.html">Academic Support<small></small></a>
                       
                     </div>
                   
                     <div class="dd-col">
                       <p class="dd-head">Our Approach</p>
                       
-                        <a class="" href="Curriculum.html">Curriculum<small>9 subjects</small></a>
+                        <a class="" href="Curriculum.html">Curriculum<small></small></a>
                       
-                        <a class="" href="ArabicIslamic.html">Arabic &amp; Islamic Studies<small>Quran, Arabic and values</small></a>
+                        <a class="" href="ArabicIslamic.html">Arabic &amp; Islamic Studies<small></small></a>
                       
-                        <a class="" href="STEM.html">STEM at Falcon<small>Science, tech and math</small></a>
+                        <a class="" href="STEM.html">STEM at Falcon<small></small></a>
                       
-                        <a class="" href="CalendarEvents.html">Academic Calendar<small>Key dates for the year</small></a>
+                        <a class="" href="CalendarEvents.html">Academic Calendar<small></small></a>
                       
                     </div>
                   
@@ -301,20 +306,20 @@
                     <div class="dd-col">
                       <p class="dd-head">Visit and Apply</p>
                       
-                        <a class="" href="VisitTour.html">Visit Our School<small>Book a free tour</small></a>
+                        <a class="" href="VisitTour.html">Visit Our School<small></small></a>
                       
-                        <a class="" href="HowToApply.html">How to Apply<small>Three simple steps</small></a>
+                        <a class="" href="HowToApply.html">How to Apply<small></small></a>
                       
-                        <a class="" href="AdmissionsFAQ.html">Admissions FAQ<small>Answers in one place</small></a>
+                        <a class="" href="AdmissionsFAQ.html">Admissions FAQ<small></small></a>
                       
-                    <a class="" href="InternationalStudents.html">International Students<small>Joining from abroad</small></a>
+                    <a class="" href="InternationalStudents.html">International Students<small></small></a>
                       
                     </div>
                   
                     <div class="dd-col">
                       <p class="dd-head">Tuition and Aid</p>
                       
-                        <a class="" href="Tuition.html">Tuition &amp; Financial Aid<small>Price, plans and help</small></a>
+                        <a class="" href="Tuition.html">Tuition &amp; Financial Aid<small></small></a>
                       
                     </div>
                   
@@ -338,22 +343,22 @@
                     <div class="dd-col">
                       <p class="dd-head">Beyond the Classroom</p>
                       
-                        <a class="" href="StudentLife.html">Student Life<small>Trips, sports and events</small></a>
+                        <a class="" href="StudentLife.html">Student Life<small></small></a>
                       
                         <a class="dd-wrap" href="AfterSchool.html">Clubs and After School / Enrichment Programs<small></small></a>
                       
-                        <a class="" href="SummerCamp.html">Summer Camp<small>Seven weeks of summer fun</small></a>
+                        <a class="" href="SummerCamp.html">Summer Camp<small></small></a>
                       
-                        <a class="" href="PhotosVideos.html">Galleries<small>Photos and videos</small></a>
+                        <a class="" href="PhotosVideos.html">Galleries<small></small></a>
                       
                     </div>
                   
                     <div class="dd-col">
                       <p class="dd-head">Families</p>
                       
-                        <a class="" href="PTSO.html">PTSO<small>Parent-Teacher-Student Organization</small></a>
+                        <a class="" href="PTSO.html">PTSO<small></small></a>
                       
-                        <a class="" href="Store.html">Uniform and Spirit Store<small>Uniforms and Falcon gear</small></a>
+                        <a class="" href="Store.html">Uniform and Spirit Store<small></small></a>
                       
                     </div>
                   
