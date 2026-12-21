@@ -20,6 +20,11 @@
       "source": "/m/AdmissionsOverview.html",
       "destination": "/m/HowToApply.html",
       "permanent": true
+    },
+    {
+      "source": "/Academics.html",
+      "destination": "/Curriculum.html",
+      "permanent": true
     }
   ]
 }
