@@ -24,7 +24,54 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/pages/Main.css">
-<style id="home-cards-no-explore">.pcard .more,.prog-b .go,.prog .go,.ab-pcard .ab-more,.ab-prog-b .ab-go{display:none!important}</style></head>
+<style id="home-cards-no-explore">.pcard .more,.prog-b .go,.prog .go,.ab-pcard .ab-more,.ab-prog-b .ab-go{display:none!important}</style><style>
+/* event-highlights 2026-12-22 (same as Mobile canvas Main): main video on top, reel(s) + event details below; arrows only with 2+ slides */
+.evh .vs-play,.evh .evh-reel{position:relative;display:block;width:100%;overflow:hidden;background:#091A33;text-decoration:none;border:0}
+.evh .vs-play img,.evh .evh-reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(0,0,.3,1)}
+.evh .evh-reel img{object-position:50% 30%}
+.evh .vs-play:hover img,.evh .evh-reel:hover img{transform:scale(1.03)}
+.evh .vs-play:focus-visible,.evh .evh-reel:focus-visible{outline:3px solid #E7A11C;outline-offset:3px}
+.evh .vs-btn{position:absolute;left:50%;top:50%;z-index:1;transform:translate(-50%,-50%);border-radius:50%;background:#E7A11C;color:#13233F;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(9,22,43,.3);transition:background .2s}
+.evh .vs-btn svg{margin-left:4px}
+.evh .vs-play:hover .vs-btn{background:#F3C664}
+.evh .evh-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,28,0) 36%,rgba(6,14,28,.76) 58%,#060E1C 78%,#060E1C 100%)}
+.evh .evh-watch{position:absolute;display:flex;align-items:center;color:#FFFFFF;font-variant-numeric:tabular-nums}
+.evh .evh-dot{border-radius:50%;background:#E7A11C;color:#13233F;display:flex;align-items:center;justify-content:center;transition:background .3s,transform .3s}
+.evh .evh-dot svg{margin-left:2px}
+.evh .evh-reel:hover .evh-dot{background:#F3C664;transform:scale(1.08)}
+.evh .evh-rq{position:absolute;color:#FFFFFF;line-height:1.3;font-weight:400}
+.evh .evh-rq small{display:block;color:#F3C664}
+.evh video.evh-vid{display:block;width:100%;object-fit:contain;background:#091A33}
+.evh-dur{position:absolute;z-index:1;display:inline-flex;align-items:center;border-radius:6px;background:rgba(8,18,34,.86);color:#FFFFFF;font-variant-numeric:tabular-nums}
+.evh-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.evh-track::-webkit-scrollbar{display:none}
+.evh-slide{margin:0;scroll-snap-align:start;display:flex;flex-direction:column;min-width:0}
+.evh-arw{width:44px;height:44px;flex:none;border-radius:50%;background:#FFFFFF;border:1px solid #DCE2EB;color:#13233F;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:0 4px 12px rgba(9,22,43,.10)}
+.evh-arw:hover{border-color:#1F3659}
+.evh:not(:has(.evh-slide + .evh-slide)) .evh-nav{display:none}
+.evh h2,.evh h3,.evh p{font-weight:400}
+.evh .evh-more{color:#1A2740;font-weight:500;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;white-space:nowrap}
+.evh{border-top:1px solid #E3E8EF}
+.evh-track{gap:20px}
+.evh-slide{gap:14px}
+.evh .evh-main{aspect-ratio:16/9;border-radius:10px;box-shadow:0 12px 26px -16px rgba(19,35,63,.5)}
+.evh .vs-btn{width:60px;height:60px}
+.evh-dur{right:10px;bottom:10px;min-height:22px;padding:0 7px;font-size:12.5px}
+.evh-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center}
+.evh-row:has(> .evh-reel + .evh-reel){grid-template-columns:repeat(2,minmax(0,1fr))}
+.evh-row:has(> .evh-reel + .evh-reel) .evh-info{grid-column:1 / -1}
+.evh .evh-reel{aspect-ratio:9/16;border-radius:10px;box-shadow:0 10px 24px rgba(9,22,43,.14)}
+.evh .evh-rq{left:12px;right:12px;bottom:48px;font-size:14px}
+.evh .evh-rq small{margin-top:4px;font-size:12px}
+.evh .evh-watch{left:12px;bottom:12px;gap:8px;font-size:12.5px}
+.evh .evh-dot{width:26px;height:26px}
+.evh-info{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.evh-info h3{margin:0;font-size:18px;line-height:1.3;color:#1A2740}
+.evh-info p{margin:0;font-size:14.5px;line-height:1.5;color:#5E6878}
+.evh-info .evh-more{margin-top:6px;font-size:15.5px}
+.evh-nav{display:flex;justify-content:center;gap:12px}
+</style>
+</head>
 <body>
 <div><div class="m">
   <div><div class="mx"><style>
@@ -131,6 +178,18 @@ div:has(> .mx > header.hb.hb-compact){margin-bottom:52px}
     <p class="lead" style="margin-top: -10px;">Photos and short films from our classrooms, trips and celebrations.</p>
     <div><div class="mgrid2"><a class="mtile mlead" href="https://www.youtube.com/watch?v=ky3HkBQ9hcU" target="_blank" rel="noopener" aria-label="Play video: Welcome to Falcon Academy, 2 minutes 14 seconds (opens YouTube)"><img src="assets/img/students-in-a-classroom-with-a-large.jpg" alt="" style="object-position: 50% 45%;"><span class="mshade" aria-hidden="true"></span><span class="mchip mchip-gold"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"></path></svg>Start here · 2:14</span><span class="mplay mplay-big" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"></path></svg></span><span class="mcap"><strong>Welcome to Falcon Academy</strong><span>A short tour of our classrooms, campus and daily life.</span></span></a><a class="mtile m-album" href="PhotoAlbum.html"><img src="assets/img/a-student-receives-a-certificate-at-an.jpg" alt="A student receives an IB Learner Profile certificate at an outdoor assembly" style="object-position: 50% 35%;"><span class="mshade" aria-hidden="true"></span><span class="mchip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Album</span><span class="mcap"><strong>IB Learner Profile Day</strong><span>September 2026</span></span></a><a class="mtile m-album" href="PhotosVideos.html"><img src="assets/img/a-high-school-student-sketching-at-an.jpg" alt="A high school student sketching at an outdoor table during art class on the Ashburn campus" style="object-position: 50% 20%;"><span class="mshade" aria-hidden="true"></span><span class="mchip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Album</span><span class="mcap"><strong>Outdoor Art Class</strong><span>Ashburn Campus</span></span></a><a class="mtile m-album" href="PhotoAlbum.html"><img src="assets/img/a-student-holds-her-award-between-two.jpg" alt="A student holds her award between two school leaders" style="object-position: 74% 35%;"><span class="mshade" aria-hidden="true"></span><span class="mchip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Album</span><span class="mcap"><strong>End-of-Year Awards</strong><span>June 2026</span></span></a><a class="mtile m-album" href="PhotosVideos.html"><img src="assets/img/a-volunteer-hands-a-young-girl-cotton.jpg" alt="A volunteer hands a young girl cotton candy at the Falcon Fall Festival" style="object-position: 50% 40%;"><span class="mshade" aria-hidden="true"></span><span class="mchip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Album</span><span class="mcap"><strong>Fall Festival</strong><span>October 2026</span></span></a></div><a class="btn btn-line" href="PhotosVideos.html" style="margin-top: 12px;">See All Galleries <span aria-hidden="true">→</span></a></div>
   </section>
+
+  <section id="events" class="sec pad evh" aria-labelledby="evh-title">
+    <h2 id="evh-title" class="h2">Event Highlights</h2><p class="lead">Watch the visits and celebrations that bring guests and families to our campuses.</p>
+    <div class="evh-track" aria-label="Event highlights">
+      <article class="evh-slide" aria-labelledby="evh-isla">
+        <a class="vs-play evh-main" href="https://files.leadconnectorhq.com/file/6b1fd61090e1a6aac9e7a731/esla-4.mp4" aria-label="Play video: ISLA Leadership Retreat 2026 at Falcon Academy (2:12)" onclick="var e=document.createElement('video');e.src=this.href;e.controls=true;e.autoplay=true;e.playsInline=true;e.poster=this.querySelector('img').src;e.className=this.className.indexOf('evh-reel')>-1?'evh-reel evh-vid':'evh-main evh-vid';this.replaceWith(e);return false"><img src="assets/img/isla-retreat-aerial-w854.webp" alt="Aerial view of the Falcon Academy Ashburn Campus" loading="lazy" decoding="async"><span class="vs-btn" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></span><span class="evh-dur" aria-hidden="true">2:12</span></a>
+        <div class="evh-row"><a class="evh-reel" href="https://files.leadconnectorhq.com/file/6b2a75391240583c344a9859/isla-222.mp4" aria-label="Play video: What our ISLA guests said (1:02)" onclick="var e=document.createElement('video');e.src=this.href;e.controls=true;e.autoplay=true;e.playsInline=true;e.poster=this.querySelector('img').src;e.className=this.className.indexOf('evh-reel')>-1?'evh-reel evh-vid':'evh-main evh-vid';this.replaceWith(e);return false"><img src="assets/img/isla-reel-testimonials-w540.webp" alt="" loading="lazy" decoding="async"><span class="evh-shade" aria-hidden="true"></span><span class="evh-rq">What Our ISLA Guests Said<small>Testimonials</small></span><span class="evh-watch" aria-hidden="true"><span class="evh-dot"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"></path></svg></span>Watch · 1:02</span></a><div class="evh-info"><h3 id="evh-isla">ISLA Leadership Retreat 2026</h3><p>December 4, 2026 · Ashburn Campus</p><a class="evh-more" href="https://falconacademy.org/isla-leadership-retreat-2026/">Read the Story →</a></div></div>
+      </article>
+    </div>
+    <div class="evh-nav"><button class="evh-arw" type="button" aria-label="Previous event" onclick="var t=this.closest('.evh').querySelector('.evh-track');t.scrollBy({left:-t.clientWidth,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button><button class="evh-arw" type="button" aria-label="Next event" onclick="var t=this.closest('.evh').querySelector('.evh-track');t.scrollBy({left:t.clientWidth,behavior:'smooth'})"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button></div>
+  </section>
+
 
   <section id="programs" class="sec sec-alt pad" aria-labelledby="prog-title">
     <div style="display: flex; flex-direction: column; gap: 6px;">
