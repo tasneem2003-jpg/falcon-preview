@@ -4495,9 +4495,10 @@ var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false
 	window.addEventListener('load', function () { (window.requestIdleCallback ? window.requestIdleCallback(prefetch, { timeout: 2000 }) : setTimeout(prefetch, 1)); });
 }());</script><script id="fa-p2-phone-h1">(function(){var q=window.matchMedia("(max-width:640px)");function s(){document.querySelectorAll(".ab-root>.ab-dsk,.ab-root>.ab-phn").forEach(function(e){var hide=e.classList.contains("ab-dsk")?q.matches:!q.matches;if(hide){e.setAttribute("aria-hidden","true");}else{e.removeAttribute("aria-hidden");}});}s();if(q.addEventListener){q.addEventListener("change",s);}else{q.addListener(s);}})();</script><script>/* event-highlights slider: side arrows */
 document.querySelectorAll('.evh').forEach(function(sec){var t=sec.querySelector('.evh-track');if(!t)return;var n=t.querySelectorAll('.evh-slide').length,pv=sec.querySelector('[data-evh=prev]'),nx=sec.querySelector('[data-evh=next]');
-function cur(){return Math.round(t.scrollLeft/Math.max(1,t.clientWidth))}
+function stp(){var s=t.querySelectorAll('.evh-slide');return s.length>1?s[1].offsetLeft-s[0].offsetLeft:Math.max(1,t.clientWidth)}
+function cur(){return Math.round(t.scrollLeft/stp())}
 function up(){var i=cur();if(pv)pv.disabled=i<=0;if(nx)nx.disabled=i>=n-1}
-function go(k){var a=t.scrollLeft,b=Math.max(0,Math.min(n-1,cur()+k))*t.clientWidth,t0=null,D=900;if(a===b)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){t.scrollLeft=b;up();return}t.style.scrollSnapType='none';function e(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}function f(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/D);t.scrollLeft=a+(b-a)*e(p);if(p<1)requestAnimationFrame(f);else{t.style.scrollSnapType='';up()}}requestAnimationFrame(f)}
+function go(k){var a=t.scrollLeft,b=Math.max(0,Math.min(n-1,cur()+k))*stp(),t0=null,D=900;if(a===b)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){t.scrollLeft=b;up();return}t.style.scrollSnapType='none';function e(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}function f(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/D);t.scrollLeft=a+(b-a)*e(p);if(p<1)requestAnimationFrame(f);else{t.style.scrollSnapType='';up()}}requestAnimationFrame(f)}
 if(pv)pv.addEventListener('click',function(){go(-1)});if(nx)nx.addEventListener('click',function(){go(1)});t.addEventListener('scroll',function(){clearTimeout(t._u);t._u=setTimeout(up,60)},{passive:true});addEventListener('resize',up);up()});
 </script>
 </body>
