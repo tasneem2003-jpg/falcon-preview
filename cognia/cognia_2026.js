@@ -7,7 +7,7 @@
 // U = {art, accr, news, tour, seal, sealWide, thumb}  (absolute or preview-relative URLs)
 
 var COG_TITLE = 'Falcon Academy Earns Full Cognia Accreditation';
-var COG_SUM = 'Falcon Academy is now fully accredited by Cognia, the global nonprofit that sets quality standards for schools.';
+var COG_SUM = 'Falcon Academy is now fully accredited by Cognia, the global nonprofit organization that sets quality standards for schools.';
 var COG_DATE = '2026-12-21', COG_DAY = 'Dec 21', COG_DAYY = 'Dec 21, 2026';
 var COG_FAQ = 'Yes. Falcon Academy is fully accredited by Cognia, the global nonprofit organization that sets quality standards for schools. We earned Cognia accreditation in December 2026 after a whole-school review. Falcon is also an IB World School for the Middle Years Programme (MYP) and an IB Candidate School for the Primary Years Programme (PYP).';
 var COG_OLD_FAQ = /Falcon Academy is an IB World School for the Middle Years Programme \(MYP\), an IB Candidate School for the Primary Years Programme \(PYP\), and a Candidate for Accreditation with Cognia\.( We are actively committed to meeting and maintaining these high global educational standards\.)?/g;
@@ -59,7 +59,7 @@ function cogHome(st, h, U) {
   h = cogRep(st, h, /<div class="ab-kx ab-kx-grid">/g, '<div class="ab-kx ab-kx-grid ab-kx-3">', 2, 'kx grid');
   var box = '<a class="ab-kx-box" href="' + U.accr + '#cognia"><div class="ab-kx-top"><div class="ab-kx-tt"><span class="ab-cred-k">Accredited</span><h3>Cognia Accredited School</h3></div>' +
     '<span class="ab-kx-badge ab-kx-seal"><img width="400" height="400" src="' + U.seal + '" alt="Cognia Accredited seal" loading="lazy" decoding="async"></span></div>' +
-    '<p>Fully accredited by Cognia, the global nonprofit that sets quality standards for schools, since December 2026.</p>' +
+    '<p>Fully accredited by Cognia, the global nonprofit organization that sets quality standards for schools, since December 2026.</p>' +
     '<span class="ab-kx-go">What Accreditation Means <span aria-hidden="true">→</span></span></a>';
   // after the IB (MYP) box
   h = cogRep(st, h, /(<a class="ab-kx-box" href="[^"]*middle-years[^"]*">[\s\S]*?<\/a>)(<a class="ab-kx-box")/g, function (m, a, b) { return a + box + b; }, 2, 'cognia box');
@@ -79,7 +79,7 @@ function cogAccr(st, h, U) {
     return '<div class="ab-cg-head"><img class="ab-cg-seal" width="400" height="400" src="' + U.seal + '" alt="Cognia Accredited seal" loading="lazy" decoding="async"><div style="display: flex; flex-direction: column; gap: 6px;">' + h2 + 'Cognia Accredited</h2>' + sub + '</div></div>';
   }, 2, 'cognia head');
   h = cogRep(st, h, /<p style="font-size: 16px; line-height: 1.65;">Falcon Academy is a <strong[^>]*>Candidate for Accreditation with Cognia<\/strong>\.[\s\S]*?<\/p>/g,
-    '<p style="font-size: 16px; line-height: 1.65;">In December 2026, Falcon Academy earned full accreditation from Cognia, the global nonprofit that sets quality standards for schools. Cognia accredits schools in the United States and around the world through its accreditation divisions, NCA CASI, NWAC and SACS CASI, which appear on our seal.</p>' +
+    '<p style="font-size: 16px; line-height: 1.65;">In December 2026, Falcon Academy earned full accreditation from Cognia, the global nonprofit organization that sets quality standards for schools. Cognia accredits schools in the United States and around the world through its accreditation divisions, NCA CASI, NWAC and SACS CASI, which appear on our seal.</p>' +
     '<p style="font-size: 16px; line-height: 1.65;">Accreditation is not a single test. Cognia’s team looked at the whole school: they visited classrooms, reviewed our evidence and met with school leaders, teachers, students and families. Earning it means Falcon meets Cognia’s standards for learning, leadership and student success.</p>', 2, 'cognia body');
   h = cogRep(st, h, />What Cognia evaluates</g, '>What Cognia evaluated<', 2, 'evaluated label');
   h = cogRep(st, h, /Falcon applied and was accepted as a candidate school\./g, 'Falcon applied and was accepted as a Cognia candidate school.', 2, 'step 1');
@@ -146,7 +146,7 @@ function cogArticleBody(S, U) {
     '          <img width="1136" height="600" src="' + U.sealWide + '" alt="The Cognia Accredited seal, with the accreditation divisions NCA CASI, NWAC and SACS CASI" fetchpriority="high" loading="eager" decoding="async">\n' +
     '        </figure>\n' +
     '        <div class="ab-art-body">\n' +
-    '          <p>We are proud to share that Falcon Academy is now fully accredited by Cognia, the global nonprofit that sets quality standards for schools.</p>\n' +
+    '          <p>We are proud to share that Falcon Academy is now fully accredited by Cognia, the global nonprofit organization that sets quality standards for schools.</p>\n' +
     '          <p>Accreditation is a voluntary, whole-school review. In September 2026, a Cognia team visited our campuses, observed classrooms and met with school leaders, teachers, students and families. They looked at how Falcon is led, how our teachers teach and how the school runs every day. In December 2026, Cognia awarded Falcon Academy full accreditation.</p>\n' +
     '          <p>For families, accreditation means an outside, independent body has checked that our school meets clear standards for learning, leadership and student success. It also commits us to keep improving: Cognia reviews accredited schools on a regular cycle.</p>\n' +
     '          <p>This milestone belongs to our whole Falcon family: our dedicated teachers and staff, our hardworking students, and the parents who trust us every day. Thank you.</p>\n' +
