@@ -295,7 +295,7 @@ button,input,select,textarea{font-family:inherit}
 .act-hint{font-size:14px!important;font-weight:500!important;color:#5E6878!important}
 .act-go{display:none!important}
 .filters{padding:0!important;border:0!important;background:transparent!important}
-.frow{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important}
+.frow{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px!important}
 .flbl{grid-column:1/-1;font-size:12px!important;min-width:0!important}
 .frow .chip{min-height:44px!important;padding:0 6px!important;justify-content:center;border-radius:12px!important;font-size:14.5px!important;font-weight:600}
 .count{font-size:14px!important}

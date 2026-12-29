@@ -48,7 +48,10 @@
   var GRADES = { all: null, k5: [0, 5], g68: [6, 8], g911: [9, 11] };
 
   document.querySelectorAll('[data-filter-root="clubs"]').forEach(function (root) {
-    var st = { type: 'all', grade: 'all', day: 'all', campus: 'all' };
+    /* The campus that is pressed in the markup is the default (Chantilly); there is no "all campuses" choice (2026-12-29). */
+    var first = root.querySelector('[data-f="campus"][aria-pressed="true"]');
+    var st = { type: 'all', grade: 'all', day: 'all', campus: first ? first.getAttribute('data-v') : 'all' };
+    var NAMES = { chantilly: ' at Chantilly', ashburn: ' at Ashburn' }, more = false;
     function inCampus(el) { return st.campus === 'all' || el.getAttribute('data-campus') === st.campus; }
 
     function inGrade(el) {
@@ -59,22 +62,46 @@
     }
 
     function apply() {
+      var items = root.querySelectorAll('[data-item]'), per = { all: 0 };
+      items.forEach(function (it) {
+        if (!inCampus(it)) return;
+        var t = it.getAttribute('data-type');
+        per.all++;
+        per[t] = (per[t] || 0) + 1;
+      });
+      if (!per[st.type]) st.type = 'all';
+      root.querySelectorAll('[data-f="type"]').forEach(function (b) {
+        var n = per[b.getAttribute('data-v')] || 0, s = b.querySelector('small');
+        if (s) s.textContent = n + (n === 1 ? ' club' : ' clubs');
+        b.hidden = !n;
+      });
       root.querySelectorAll('[data-f]').forEach(function (b) {
         var on = b.getAttribute('data-v') === st[b.getAttribute('data-f')];
         b.classList.toggle(b.classList.contains('act-btn') ? 'act-on' : 'chip-on', on);
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
 
-      var items = root.querySelectorAll('[data-item]'), shown = 0;
+      var shown = 0, hits = [];
       items.forEach(function (it) {
         var ok = (st.type === 'all' || it.getAttribute('data-type') === st.type) && inGrade(it) && inCampus(it) &&
           (st.day === 'all' || it.getAttribute('data-day') === st.day);
         it.hidden = !ok;
-        if (ok) shown++;
+        if (ok) hits.push(it);
       });
+      shown = hits.length;
+      var moreBtn = root.querySelector('.clubs-more');
+      if (moreBtn) {
+        var cut = !more && hits.length > 8;
+        moreBtn.hidden = !cut;
+        if (cut) {
+          moreBtn.textContent = 'Show ' + (hits.length - 6) + ' more clubs';
+          hits.slice(6).forEach(function (it) { it.hidden = true; });
+          shown = 6;
+        }
+      }
       var count = root.querySelector('[data-count]');
-      if (count) count.textContent = shown === items.length ? 'Showing all ' + items.length + ' clubs' : 'Showing ' + shown + ' of ' + items.length + ' clubs';
-      var all = st.type === 'all' && st.grade === 'all' && st.day === 'all' && st.campus === 'all';
+      if (count) count.textContent = (shown === per.all ? 'Showing all ' + per.all : 'Showing ' + shown + ' of ' + per.all) + ' clubs' + (st.type === 'all' ? NAMES[st.campus] || '' : '');
+      var all = st.type === 'all' && st.grade === 'all' && st.day === 'all';
       root.querySelectorAll('.reset[data-reset]').forEach(function (b) { b.hidden = all; });
       root.querySelectorAll('[data-empty]').forEach(function (e) { e.hidden = shown > 0; });
 
@@ -97,11 +124,14 @@
       if (b) {
         var f = b.getAttribute('data-f'), v = b.getAttribute('data-v');
         st[f] = (f === 'type' && st.type === v) ? 'all' : v;
+        more = false;
         apply();
         return;
       }
+      if (e.target.closest('.clubs-more')) { more = true; apply(); return; }
       if (e.target.closest('[data-reset]')) {
-        st.type = st.grade = st.day = st.campus = 'all';
+        st.type = st.grade = st.day = 'all';
+        more = false;
         apply();
         return;
       }
@@ -116,6 +146,7 @@
         root.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== name; });
       }
     });
+    apply();
   });
 })();
 
