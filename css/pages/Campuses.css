@@ -33,8 +33,8 @@
 .cd-pill{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;background:#E7A11C;color:#13233F;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .cd-body{padding:22px 26px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .cd-grades{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding-bottom:12px;border-bottom:1px solid #E6EAF1}
-.cd-grades b{font-size:40px;font-weight:800;line-height:1;letter-spacing:-0.02em;color:#C98A0B}
-.cd-grades span{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5A6478}
+.cd-grades b{font-size:40px;font-weight:500;line-height:1;letter-spacing:-0.02em;color:#C98A0B}
+.cd-grades span{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#5A6478}
 .cd-body h2{font-size:24px;font-weight:700;margin-top:4px}
 .cd-body h2 a{color:inherit;text-decoration:none}.cd-body h2 a:hover{text-decoration:underline;text-underline-offset:4px}
 .cd-desc{font-size:16px;line-height:1.55;color:#5E6878}
