@@ -236,13 +236,13 @@ body{margin:0;background:#fff}
 }
 .pk .dg .tx{position:relative;z-index:1}
 /* ---- Chantilly + Ashburn: list and tall map, a white section of its own under the five navy cards (her notes, 31 Dec) ---- */
-.pk .whr .gbar{margin-bottom:0;padding:96px 0 110px;background:#fff}
-.pk .whr .gbar::after{bottom:0}
+.pk .whr .gbar{margin-bottom:0;padding:96px 0;background:#fff}
+.pk .whr .gbar::after{content:none}
 .pk .whr .gbar .t1{text-align:left;margin:0}
 .pk .whr .gbar p,.pk .whr .gbar dd{color:#2A3850}
 .pk .whr .dt2 .ic{color:#B4740A}
 .pk .whr .mp{border:1px solid #D9E1EB}
-@media (max-width:640px){.pk .whr .gbar{padding:60px 0 74px}.pk .whr .gbar .mp{height:320px;min-height:0}}
+@media (max-width:640px){.pk .whr .gbar{padding:60px 0}.pk .whr .gbar .mp{height:320px;min-height:0}}
 .pk .whr .btn{gap:8px}
 @media (max-width:640px){.pk .whr .btn{display:flex;width:100%}}
 /* ---- arrows beside the parent videos ---- */
