@@ -35,7 +35,7 @@ body{margin:0;background:#fff}
 .pk .mm{background:#fff;border-bottom:1px solid #DCE3EC;padding:8px 20px 16px}
 .pk .mm a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid #E6EBF2;font-weight:600;color:#13233F}
 /* ---- Our Campuses ---- */
-.pk .two{display:grid;gap:6px;background:#fff}
+.pk .two{display:block}
 .pk .svs{display:grid;gap:20px;max-width:980px;margin:0 auto}
 .pk .svc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:#fff;border-radius:14px;padding:34px 40px}
 .pk .svc .rnd{width:72px;height:72px;margin:0}.pk .svc .rnd .ic{width:34px;height:34px}
@@ -135,3 +135,94 @@ body{margin:0;background:#fff}
 .pk>.hd{position:sticky;top:0;z-index:30}
 .pk .hd .nav .nd+.nd a.n{border-left:1px solid #46556F}
 .pk .mm{position:sticky;top:71px;z-index:29;max-height:calc(100vh - 71px);overflow:auto}
+/* ==== UI/UX review, 31 Dec 2026 (evening) ==== */
+/* no lonely last words in centred text */
+.pk .t1c .p,.pk .nh .p,.pk .mixp .z-p{text-wrap:balance}
+/* banners: headline stays centred (her rule, 29 Dec); the photo is moved per page so faces and signs stay clear of it */
+.pk .pbn h1{text-shadow:0 2px 18px rgba(6,14,28,.55)}
+.pk.p-OurCampuses .pbn h1{max-width:460px}
+.pk.p-Leadership .pbn>img{object-position:50% 25%!important}
+.pk.p-FacultyStaff .pbn>img{object-position:50% 56%!important}
+.pk.p-ElementarySchool .pbn>img{object-position:50% 56%!important}
+.pk .pbn .loc{font-size:15.5px;color:#EEF2F7}
+.pk .mix .z-l{color:#fff;font-size:16px;text-shadow:0 1px 10px rgba(6,14,28,.6)}
+.pk .mix h1{text-shadow:0 2px 18px rgba(6,14,28,.35)}
+/* one corner radius for cards and photos */
+.pk .pg .pt{border-radius:14px!important}
+.pk .sjs .obx,.pk .urg,.pk .sjs .nwc{border-radius:14px}
+.pk .sjs .obx{border:1px solid #DCE3EC}
+.pk .sjs .nwc{overflow:hidden}
+.pk .bx.ctr{border-radius:14px}
+.pk .fld input,.pk .fld select,.pk .fld textarea{border-radius:8px}
+.pk button.btn{font-weight:600}
+.pk .itp i{display:none!important}
+.pk .itp .p{margin-top:6px}
+/* campus pages: even photos, compact fact cards, questions lined up with their heading */
+.pk .nls>img{height:430px;min-height:0;max-height:none}
+.pk .vcd .card{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-content:center;padding:24px 18px}
+.pk .vcd .rnd{grid-row:1/span 4;width:48px;height:48px;margin:0}.pk .vcd .rnd .ic{width:23px;height:23px}
+.pk .vcd .lnk{margin-bottom:-8px}
+.pk .p-Ashburn .card,.pk.p-Ashburn .tint .g2>.card{border:1px solid #DCE3EC}
+.pk .qa>div{margin-top:-14px!important}
+/* people: same tile size in every group, white ground so the portraits keep their edges */
+.pk.p-FacultyStaff .tint:not(:has(.bx)){background:#fff}
+.pk.p-FacultyStaff .sec:has(.pg)+.sec:has(.pg)>.w::before{content:"";display:block;height:1px;background:#DCE3EC;margin-bottom:72px}
+.pk.p-FacultyStaff .sec:has(.pg){padding:0 0 72px!important}
+.pk.p-FacultyStaff .pbn+.sec+.sec{padding-top:72px!important}
+.pk .pg.x3{max-width:875px}
+.pk .pg .pt,.pk .pg .pt .ini,.pk .tint .pg .pt,.pk .tint .pg .pt .ini{background:#EEF2F7!important}
+.pk .lead2 .big2{font-weight:700}
+.pk .lead2 .sub{margin-top:6px!important;font-size:18px}
+/* day / grade tabs */
+.pk .sld .big2{margin-bottom:14px}.pk .sld .big2+.p{margin-top:0!important}
+.pk.p-OurStory .sld .pic{height:360px}
+.pk .cq .p.sm{font-size:17px;line-height:1.6}.pk .cq .split{gap:72px}.pk .cq .h3{font-size:22px;font-weight:700}
+.pk .mz.four figure:nth-child(n+3){grid-column:span 3}
+/* Share Your Story: even grid */
+.pk .fam{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pk .fam>*{display:flex;flex-direction:column;justify-content:center;min-height:250px;margin:0}
+.pk .fam blockquote footer{margin-top:14px}
+.pk .fam figure{position:relative;overflow:hidden;border-radius:16px}
+.pk .fam figure img{position:absolute;inset:0;height:100%!important}
+.pk .ask{border:1px solid #DCE3EC;border-radius:16px;padding:30px 34px;align-items:flex-start}
+.pk .vd.wd2 .tm{right:auto;bottom:auto;left:12px;top:12px}
+/* Careers */
+.pk.p-Careers .nbl .g3 .card{flex-direction:row;align-items:center;gap:18px;padding:26px 24px}.pk.p-Careers .nbl .g3 .rnd{margin:0;flex:none}
+.pk .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pk .roles .all{grid-column:1/-1}.pk .roles .rls{margin-top:12px;gap:0 36px}
+.pk .roles .all .rls{grid-template-columns:repeat(3,minmax(0,1fr))}.pk .roles .one .rls{grid-template-columns:minmax(0,1fr)}
+.pk .roles .one .rls a:last-child{border:0}
+/* News: 2 large, then rows of 4 */
+@media (min-width:1101px){.pk .kin .rnw{grid-template-columns:repeat(4,minmax(0,1fr))}.pk .kin .rnw>a:nth-child(-n+2){grid-column:span 2}.pk .kin .rnw>a:nth-child(-n+2) img{height:320px}.pk .kin .rnw>a:nth-child(-n+2) .h3{font-size:22px}.pk .kin .rnw>a:nth-child(n+3) img{height:176px}.pk .kin .rnw>a:nth-child(n+3) .h3{font-size:17px}}
+@media (min-width:1101px){.pk.p-Chantilly .vcd .card{column-gap:12px;padding:24px 14px}.pk.p-Chantilly .vcd .card .p{letter-spacing:-.015em}}
+/* Our Campuses panels as on the picked board */
+.pk .two .big2{font-weight:400;font-size:34px;color:#fff}.pk .two .big2+.bar3{display:flex;margin:16px 0 20px}.pk .two .big2+.bar3+*{margin-top:0!important}
+@media (max-width:1100px){.pk .fam,.pk .roles{grid-template-columns:repeat(2,minmax(0,1fr))}.pk .roles .all .rls{grid-template-columns:repeat(2,minmax(0,1fr))}.pk .nls>img{height:340px}}
+@media (max-width:640px){
+.pk .pbn .loc{font-size:14px}
+.pk main p.ctr>.btn,.pk main .bx>.btn,.pk .ask .btn,.pk form button.btn,.pk .dg .tx>.btn{width:100%}
+.pk .z-ad.pin span{flex:0 1 auto;max-width:205px}
+.pk .nls>img{height:230px}
+.pk .vcd .card{padding:20px 18px;column-gap:16px}
+.pk .fam,.pk .roles,.pk .roles .all .rls{grid-template-columns:minmax(0,1fr)}.pk .fam{gap:16px}.pk .fam>*{min-height:0;padding:26px 24px!important}.pk .fam figure{height:230px}
+.pk .ask{padding:24px!important}
+.pk.p-Careers .nbl .g3{gap:12px!important}.pk.p-Careers .nbl .g3 .card{padding:18px}.pk.p-Careers .nbl .g3 .rnd{width:46px;height:46px}
+.pk .slt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pk .slt button{padding:0 8px}.pk .slt:has(>:nth-child(5):last-child)>:last-child{grid-column:1/-1}.pk.p-OurStory .slt{grid-template-columns:repeat(4,minmax(0,1fr))}.pk.p-OurStory .slt button{padding:0 2px;font-size:14px}
+.pk .qa>div+div,.pk .qa>:nth-child(2){margin-top:6px!important}
+.pk .mz.four figure:nth-child(n){grid-column:span 6}
+.pk.p-OurStory .sld .pic{height:220px}
+.pk .pg.x3>li{width:calc((100% - 18px)/2)}.pk .pg.x3.solo>li{width:52%}
+.pk .sjs form+*,.pk .sjs .p{max-width:none}
+/* icon items and subject cards become short rows */
+.pk .g3:has(>.icr){gap:28px!important}
+.pk .g3>.icr{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:18px;text-align:left}
+.pk .g3>.icr .ic{grid-row:1/span 3;margin:0;width:40px;height:40px}
+.pk .g4:has(>.icr):not(:has(.p)){grid-template-columns:1fr 1fr;gap:32px 16px!important}
+.pk.p-ElementarySchool .g3:has(>.cc),.pk.p-MiddleSchool .g3:has(>.cc){gap:22px!important}
+.pk.p-ElementarySchool .cc,.pk.p-MiddleSchool .cc{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:16px;align-content:center;grid-template-rows:auto auto 1fr}
+.pk.p-ElementarySchool .cc img,.pk.p-MiddleSchool .cc img{grid-row:1/span 3;height:104px;border-radius:12px}
+.pk.p-ElementarySchool .cc .hh,.pk.p-MiddleSchool .cc .hh{margin:0 0 4px}
+.pk.p-ElementarySchool .cc .h3,.pk.p-MiddleSchool .cc .h3{font-size:18px}
+.pk.p-ElementarySchool .cc :is(.p,.sub),.pk.p-MiddleSchool .cc :is(.p,.sub){font-size:15.5px!important;line-height:1.45}
+.pk .two .big2{font-size:27px}
+}
