@@ -229,3 +229,9 @@ body{margin:0;background:#fff}
 .pk.p-ElementarySchool .cc :is(.p,.sub),.pk.p-MiddleSchool .cc :is(.p,.sub){font-size:15.5px!important;line-height:1.45}
 .pk .two .big2{font-size:27px}
 }
+/* ---- slanted photo panels: the edge keeps one distance from the text at every browser zoom ---- */
+@media (min-width:1101px){
+.pk .dg .im{width:min(55%,calc(50% + 52px));clip-path:polygon(0 0,100% 0,calc(100% - min(22%,174px)) 100%,0 100%)}
+.pk .dg.r .im{clip-path:polygon(min(22%,174px) 0,100% 0,100% 100%,0 100%)}
+}
+.pk .dg .tx{position:relative;z-index:1}
