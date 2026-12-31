@@ -255,7 +255,7 @@ body{margin:0;background:#fff}
 .pk .var.pv{left:-24px}.pk .var.nx{right:-24px}
 @media (max-width:640px){.pk .var.pv{left:10px}.pk .var.nx{right:10px}}
 /* ---- Leadership: teachers panel exactly as on her picture; the panel grows with the screen so the teacher is never cut ---- */
-.pk .dg.tch{background:#24518C;color:#fff}
+.pk .dg.tch{background:#13233F;color:#fff;margin-bottom:72px}
 .pk .dg.tch .big2{font-weight:400;font-size:34px;color:#fff}
 .pk .dg.tch .big2+.bar3{display:flex;margin:16px 0 20px}
 .pk .dg.tch .big2+.bar3+*{margin-top:0!important}
@@ -263,7 +263,7 @@ body{margin:0;background:#fff}
 @media (min-width:1101px){.pk .dg.tch{min-height:clamp(460px,31.5vw,840px)}}
 .pk .dg.tch .ph{object-position:40% 12%!important}
 @media (min-width:641px) and (max-width:1100px){.pk .dg.tch .im{min-height:min(46vw,460px)}}
-@media (max-width:640px){.pk .dg.tch .big2{font-size:27px}}
+@media (max-width:640px){.pk .dg.tch{margin-bottom:52px}.pk .dg.tch .big2{font-size:27px}}
 /* ---- Faculty & Staff: one page heading on top, the group names are smaller section labels ---- */
 .pk.p-FacultyStaff .sec:has(.pg) .t1{font-size:30px}
 .pk.p-FacultyStaff .sec:has(.pg) .t1c{margin-bottom:36px}
