@@ -1,4 +1,6 @@
 /* Pages picked on 31 Dec 2026. Loaded after falcon.css. */
+html{scroll-padding-top:112px}
+body{margin:0;background:#fff}
 .pk{--line:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9C50 3 120 2 198 6M14 12C70 7 130 7 186 10' fill='none' stroke='%23F2B33A' stroke-width='3.500' stroke-linecap='round'/%3E%3C/svg%3E")}
 .pk [hidden]{display:none!important}
 /* ---- the approved heading: navy, bold, yellow brush line under the key words; text centred under it ---- */
@@ -129,3 +131,7 @@
 .pk .idg a span{height:170px}
 }
 @media (prefers-reduced-motion:reduce){.pk .dd,.pk .tdd .chv{transition:none}}
+/* ---- header as on the live site: stays on top, thin lines between menu items ---- */
+.pk>.hd{position:sticky;top:0;z-index:30}
+.pk .hd .nav .nd+.nd a.n{border-left:1px solid #46556F}
+.pk .mm{position:sticky;top:71px;z-index:29;max-height:calc(100vh - 71px);overflow:auto}
