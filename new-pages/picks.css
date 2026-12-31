@@ -36,11 +36,14 @@ body{margin:0;background:#fff}
 .pk .mm a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid #E6EBF2;font-weight:600;color:#13233F}
 /* ---- Our Campuses ---- */
 .pk .two{display:block}
-.pk .svs{display:grid;gap:20px;max-width:980px;margin:0 auto}
-.pk .svc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:#fff;border-radius:14px;padding:34px 40px}
-.pk .svc .rnd{width:72px;height:72px;margin:0}.pk .svc .rnd .ic{width:34px;height:34px}
+.pk .svs{display:grid;grid-auto-rows:1fr;gap:20px}
+.pk .svc{background:#fff;border-radius:14px;padding:30px 32px 26px}
+.pk .svc .rnd{width:56px;height:56px;margin:0 0 18px}.pk .svc .rnd .ic{width:26px;height:26px}
 .pk .svc .h3{font-size:22px;font-weight:700;margin-bottom:6px}
-.pk .svc .p{font-size:17px}
+.pk .svc .p{font-size:17px;text-wrap:balance}
+.pk .svc .lnk{margin-bottom:-10px}
+.pk.p-OurCampuses .t1c{max-width:840px}
+.pk .two .dg .tx .p,.pk .two .dg .tx .sub{color:#fff}
 /* ---- campus pages ---- */
 .pk .mix .z-ph{height:640px;min-height:0;margin-bottom:-74px;align-items:end}
 .pk .mix .z-ph::after{background:linear-gradient(0deg,rgba(19,35,63,.95),rgba(19,35,63,.55) 46%,rgba(19,35,63,0) 80%)}
@@ -124,7 +127,7 @@ body{margin:0;background:#fff}
 .pk .mix .z-ph{height:500px;margin-bottom:-60px}.pk .mix .z-ph .w{padding-bottom:92px}.pk .mix h1{font-size:33px}
 .pk .mixp{padding-top:30px}.pk .mixp .z-p{font-size:17px}
 .pk .vcd{grid-template-columns:minmax(0,1fr);gap:14px}.pk .vmap .mp{min-height:300px}
-.pk .svc{grid-template-columns:minmax(0,1fr);gap:16px;padding:26px 22px}.pk .svc .rnd{width:56px;height:56px}.pk .svc .rnd .ic{width:27px;height:27px}
+.pk .svs{grid-auto-rows:auto}.pk .svc{padding:26px 22px}.pk .svc .rnd{margin-bottom:16px}
 .pk .pg.solo>li{width:52%}.pk .pg.five{gap:24px 18px}.pk .pg.five>li{width:calc((100% - 18px)/2)}
 .pk .tp3{grid-template-columns:minmax(0,1fr)}
 .pk .lg3{gap:20px 28px}.pk .lg3 img{height:78px;max-width:120px}
