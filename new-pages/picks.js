@@ -20,6 +20,13 @@
       n.focus(); n.click(); e.preventDefault();
     });
   });
+  // arrows beside the parent videos: previous / next, and round again
+  $('.var').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var all = $('[data-t]', a.closest('.ply')), i = all.findIndex(function (x) { return x.getAttribute('aria-selected') === 'true'; });
+      all[(i + Number(a.dataset.go) + all.length) % all.length].click();
+    });
+  });
   // phone menu
   var mb = document.querySelector('.hd .menu'), mm = document.getElementById('mm');
   if (mb && mm) mb.addEventListener('click', function () { mm.hidden = !mm.hidden; mb.setAttribute('aria-expanded', String(!mm.hidden)); });

@@ -235,11 +235,22 @@ body{margin:0;background:#fff}
 .pk .dg.r .im{clip-path:polygon(min(22%,174px) 0,100% 0,100% 100%,0 100%)}
 }
 .pk .dg .tx{position:relative;z-index:1}
-/* ---- Chantilly + Ashburn: list and tall map right under the five cards (her pictures, 31 Dec) ---- */
-.pk .whr .gbar{margin-bottom:0;padding:0 0 90px}
+/* ---- Chantilly + Ashburn: list and tall map, a white section of its own under the five navy cards (her notes, 31 Dec) ---- */
+.pk .whr .gbar{margin-bottom:0;padding:96px 0 110px;background:#fff}
 .pk .whr .gbar::after{bottom:0}
-.pk .whr .gbar>.w::before{content:"";grid-column:1/-1;height:1px;background:#3B4B67;margin-bottom:20px}
 .pk .whr .gbar .t1{text-align:left;margin:0}
-@media (max-width:640px){.pk .whr .gbar{padding:0 0 62px}.pk .whr .gbar>.w::before{margin-bottom:4px}.pk .whr .gbar .mp{height:320px;min-height:0}}
+.pk .whr .gbar p,.pk .whr .gbar dd{color:#2A3850}
+.pk .whr .dt2 .ic{color:#B4740A}
+.pk .whr .mp{border:1px solid #D9E1EB}
+@media (max-width:640px){.pk .whr .gbar{padding:60px 0 74px}.pk .whr .gbar .mp{height:320px;min-height:0}}
 .pk .whr .btn{gap:8px}
 @media (max-width:640px){.pk .whr .btn{display:flex;width:100%}}
+/* ---- arrows beside the parent videos ---- */
+.pk .ply>:first-child{position:relative;width:100%;max-width:400px;margin:0 auto}
+.pk .ply .vd{max-width:none}
+.pk .var{position:absolute;top:50%;z-index:2;width:48px;height:48px;margin-top:-24px;padding:0;border:0;border-radius:50%;background:#fff;color:#13233F;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 16px rgba(6,14,28,.35);transition:background .2s}
+.pk .var svg{width:22px;height:22px}
+.pk .var:hover{background:#E7A11C}
+.pk .var:focus-visible{outline:3px solid #F0AE33;outline-offset:3px}
+.pk .var.pv{left:-24px}.pk .var.nx{right:-24px}
+@media (max-width:640px){.pk .var.pv{left:10px}.pk .var.nx{right:10px}}
