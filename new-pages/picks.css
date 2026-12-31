@@ -235,3 +235,11 @@ body{margin:0;background:#fff}
 .pk .dg.r .im{clip-path:polygon(min(22%,174px) 0,100% 0,100% 100%,0 100%)}
 }
 .pk .dg .tx{position:relative;z-index:1}
+/* ---- Chantilly + Ashburn: list and tall map right under the five cards (her pictures, 31 Dec) ---- */
+.pk .whr .gbar{margin-bottom:0;padding:0 0 90px}
+.pk .whr .gbar::after{bottom:0}
+.pk .whr .gbar>.w::before{content:"";grid-column:1/-1;height:1px;background:#3B4B67;margin-bottom:20px}
+.pk .whr .gbar .t1{text-align:left;margin:0}
+@media (max-width:640px){.pk .whr .gbar{padding:0 0 62px}.pk .whr .gbar>.w::before{margin-bottom:4px}.pk .whr .gbar .mp{height:320px;min-height:0}}
+.pk .whr .btn{gap:8px}
+@media (max-width:640px){.pk .whr .btn{display:flex;width:100%}}
