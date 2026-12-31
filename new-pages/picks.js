@@ -20,6 +20,16 @@
       n.focus(); n.click(); e.preventDefault();
     });
   });
+  // Watch: the video plays in place of the card; choosing another one stops it
+  function stop() { $('.ply video').forEach(function (v) { v.pause(); v.previousElementSibling.hidden = false; v.remove(); }); }
+  $('.wch').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); stop();
+      var v = document.createElement('video'); v.className = 'vdp'; v.src = a.href; v.poster = a.querySelector('img').src; v.controls = true; v.playsInline = true; v.setAttribute('aria-label', a.querySelector('.vq').firstChild.textContent);
+      a.after(v); a.hidden = true; v.focus(); v.play().catch(function () {});
+    });
+  });
+  $('.ply [data-t]').forEach(function (b) { b.addEventListener('click', stop); });
   // arrows beside the parent videos: previous / next, and round again
   $('.var').forEach(function (a) {
     a.addEventListener('click', function () {
