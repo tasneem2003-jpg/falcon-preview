@@ -296,3 +296,6 @@ body{margin:0;background:#fff}
 @media (max-width:640px){.pk .vcard .vb{padding:18px 18px 22px}}
 .pk .pt img[src*="habibe-aksoy-2026"]{object-position:50% 0}
 .pk .two .btn{gap:8px}
+/* ---- Faculty & Staff: Join Our Team in the navy band, with its gold button ---- */
+.fa.pk .tbn.join a{min-height:48px;padding:0 26px;border:0;background:#E7A11C;color:#13233F;font-weight:600}
+.fa.pk .tbn.join a:hover{background:#F2B33A}
