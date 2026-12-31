@@ -151,3 +151,39 @@ body{margin:0}
 .pg-loc{display:block;margin:0 0 8px;font-size:14.5px;line-height:1.35;font-weight:700;letter-spacing:0;text-transform:none;color:#F3C664}
 .cpg-ht .pg-loc{color:#8A5A00}
 .pb-text .pg-loc{text-shadow:0 1px 3px rgba(13,25,46,.75)}
+/* questions, Dual Enrollment look 2026-12-31 */
+.qa.qa{background:#FFFFFF;border:1px solid #DCE2EB;border-radius:16px;padding:40px;text-align:left}
+.qa.qa .qa-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 64px;align-items:start}
+.qa.qa .qa-row + .qa-row{border-top:1px solid #DCE2EB;margin-top:28px;padding-top:36px}
+.qa.qa .qa-head h2{margin:0;font-size:32px;font-weight:700;line-height:1.2;text-wrap:balance;color:#13233F}
+.qa.qa.qa-rows .qa-head h2{font-size:24px;line-height:1.3;padding-top:14px}
+.qa.qa .qa-head p{margin:10px 0 0;font-size:16.5px;line-height:1.6;color:#4B5566}
+.qa.qa .qa-head p a{color:#1F3659;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.qa.qa .qa-group{margin:0;padding:26px 0 10px;border-bottom:1px solid #DCE2EB;font-size:13px;font-weight:800;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:#8A5A00}
+.qa.qa .qa-group:first-child{padding-top:4px}
+.qa.qa .qa-item{margin:0;padding:0;border:0;border-bottom:1px solid #DCE2EB;border-radius:0;background:none}
+.qa.qa .qa-item:last-child{border-bottom:0}
+.qa.qa .qa-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;box-sizing:border-box;font-size:18.5px;font-weight:600;line-height:1.4;color:#1A2740}
+.qa.qa .qa-item summary::-webkit-details-marker{display:none}
+.qa.qa .qa-ic{flex:none;width:32px;height:32px;border-radius:50%;background:#EEF2F7;position:relative}
+.qa.qa .qa-ic::before,.qa.qa .qa-ic::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:#1F3659}
+.qa.qa .qa-ic::after{transform:rotate(90deg);transition:opacity .2s ease}
+.qa.qa .qa-item[open] .qa-ic{background:#13233F}
+.qa.qa .qa-item[open] .qa-ic::before{background:#FFFFFF}
+.qa.qa .qa-item[open] .qa-ic::after{opacity:0}
+.qa.qa .qa-a{padding:0 48px 20px 0;font-size:17px;line-height:1.65;color:#4B5566}
+.qa.qa .qa-a a{color:#1F3659;font-weight:600}
+.qa.qa .qa-a .qa-go{text-decoration:none;margin-right:10px}
+.qa.qa .qa-a .qa-go:hover{text-decoration:underline;text-underline-offset:3px}
+.qa-more.qa-more{margin:28px 0 0;font-size:16.5px;line-height:1.6;color:#4B5566}
+.qa-more.qa-more a{color:#1F3659;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:860px){
+.qa.qa{padding:22px 18px 8px;border-radius:14px}
+.qa.qa .qa-row{grid-template-columns:minmax(0,1fr);gap:12px}
+.qa.qa .qa-row + .qa-row{margin-top:8px;padding-top:24px}
+.qa.qa .qa-head h2{font-size:27px}
+.qa.qa.qa-rows .qa-head h2{font-size:22px;padding-top:0}
+.qa.qa .qa-item summary{font-size:17.5px}
+.qa.qa .qa-a{padding-right:0;font-size:16.5px}
+}
+/* end questions */
