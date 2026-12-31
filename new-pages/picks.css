@@ -304,3 +304,20 @@ body{margin:0;background:#fff}
 .pk .rls a:is(:hover,:focus-visible) span{transform:translateX(4px)}
 .pk .btn:is(:hover,:focus-visible) span[aria-hidden]{transform:translate(2px,-2px)}
 @media (prefers-reduced-motion:reduce){.pk .cc .hh svg,.pk .rls a span,.pk .btn span[aria-hidden]{transition:none}}
+/* ---- parent questions on the three school pages: the look every FAQ on the live site has ---- */
+.pk .qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 64px;align-items:start;background:#fff;border:1px solid #DCE2EB;border-radius:16px;padding:40px;text-align:left}
+.fa.pk .qa .t1{font-size:32px;line-height:1.2;text-align:left;margin:12px 0 0;text-wrap:balance}
+.pk .qa details{border-bottom:1px solid #DCE2EB}
+.pk .qa details:last-child{border-bottom:0}
+.pk .qa summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;font-size:18.5px;font-weight:600;line-height:1.4;color:#13233F}
+.pk .qa summary::-webkit-details-marker{display:none}
+.pk .qa summary i{flex:none;width:32px;height:32px;border-radius:50%;background:#EEF2F7;position:relative}
+.pk .qa summary i::before,.pk .qa summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:#13233F}
+.pk .qa summary i::after{transform:rotate(90deg);transition:opacity .2s ease}
+.pk .qa details[open] summary i{background:#13233F}
+.pk .qa details[open] summary i::before{background:#fff}
+.pk .qa details[open] summary i::after{opacity:0}
+.pk .qa .a{padding:0 48px 20px 0;font-size:17px;line-height:1.65;color:#4B5566}
+.fa.pk .qa .go{color:#1F3659;font-weight:600;margin-right:10px}
+.fa.pk .qa .go:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){.pk .qa{grid-template-columns:minmax(0,1fr);gap:12px;padding:22px 18px 8px;border-radius:14px}.fa.pk .qa .t1{font-size:27px;margin:0}.pk .qa summary{font-size:17.5px}.pk .qa .a{padding-right:0;font-size:16.5px}}
