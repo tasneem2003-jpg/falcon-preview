@@ -298,3 +298,9 @@ body{margin:0;background:#fff}
 /* ---- Faculty & Staff: Join Our Team in the navy band, with its gold button ---- */
 .fa.pk .tbn.join a{min-height:48px;padding:0 26px;border:0;background:#E7A11C;color:#13233F;font-weight:600}
 .fa.pk .tbn.join a:hover{background:#F2B33A}
+/* ---- every arrow slides a little on hover, like the text links ---- */
+.pk .cc .hh svg,.pk .rls a span,.pk .btn span[aria-hidden]{display:inline-block;transition:transform .2s ease}
+.pk a.cc:is(:hover,:focus-visible) .hh svg{transform:translateX(6px)}
+.pk .rls a:is(:hover,:focus-visible) span{transform:translateX(4px)}
+.pk .btn:is(:hover,:focus-visible) span[aria-hidden]{transform:translate(2px,-2px)}
+@media (prefers-reduced-motion:reduce){.pk .cc .hh svg,.pk .rls a span,.pk .btn span[aria-hidden]{transition:none}}
